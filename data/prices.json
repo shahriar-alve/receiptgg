@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T15:19:07.867092+00:00",
+  "updated_at": "2026-11-29T15:21:29.200461+00:00",
   "source": "startech.com.bd",
   "categories": {
     "processor": [
@@ -310,6 +310,11 @@
     ],
     "ram": [
       {
+        "name": "Addlink Spider S4 8GB DDR4 3200MHz Desktop RAM",
+        "price_bdt": 7500,
+        "url": "https://www.startech.com.bd/addlink-spider-s4-8gb-3200mhz-ram"
+      },
+      {
         "name": "OCPC VS 8GB DDR3 1600MHz Desktop RAM",
         "price_bdt": 3150,
         "url": "https://www.startech.com.bd/ocpc-vs-8gb-ddr3-ram"
@@ -326,7 +331,7 @@
       },
       {
         "name": "Netac Shadow III 8GB DDR4 3200MHz Desktop RAM",
-        "price_bdt": 7699,
+        "price_bdt": 7950,
         "url": "https://www.startech.com.bd/netac-shadow-iii-8gb-ddr4-3200mhz-ram"
       },
       {
@@ -388,11 +393,6 @@
         "name": "Team T-CREATE EXPERT 8GB DDR4 3200MHz Desktop RAM",
         "price_bdt": 8550,
         "url": "https://www.startech.com.bd/team-t-create-expert-8gb-ddr4-ram"
-      },
-      {
-        "name": "Addlink Spider S4 8GB DDR4 3200MHz Desktop RAM",
-        "price_bdt": 7500,
-        "url": "https://www.startech.com.bd/addlink-spider-s4-8gb-3200mhz-ram"
       },
       {
         "name": "OCPC X3 RGB DDR4 3200MHz 8GB Desktop RAM",
@@ -508,7 +508,7 @@
       },
       {
         "name": "Netac NV3000 250GB M.2 2280 NVMe PCIe Gen 3 x4 SSD",
-        "price_bdt": 6300,
+        "price_bdt": 5990,
         "url": "https://www.startech.com.bd/netac-nv3000-250gb-ssd"
       }
     ],
@@ -754,7 +754,7 @@
       },
       {
         "name": "Dahua DHI-LM22-A201YF 21.45\" IPS Full HD 100Hz Monitor",
-        "price_bdt": 7999,
+        "price_bdt": 8499,
         "url": "https://www.startech.com.bd/dahua-dhi-lm22-a201yf-100hz-monitor"
       },
       {
@@ -819,11 +819,6 @@
       }
     ],
     "keyboard": [
-      {
-        "name": "IMICE AN-350 Gaming Keyboard Mouse Combo",
-        "price_bdt": 1350,
-        "url": "https://www.startech.com.bd/imice-an-350-gaming-combo"
-      },
       {
         "name": "IMICE AN-500 Wireless Keyboard Mouse Combo",
         "price_bdt": 1700,
@@ -918,6 +913,11 @@
         "name": "Redragon BK-7543 Keyboard with Bangla",
         "price_bdt": 599,
         "url": "https://www.startech.com.bd/redragon-bk-7543-keyboard-with-bangla"
+      },
+      {
+        "name": "Rapoo NK2600 Spill- Resistant Wired Keyboard with Bangla",
+        "price_bdt": 649,
+        "url": "https://www.startech.com.bd/rapoo-nk2600-wired-keyboard"
       }
     ],
     "mouse": [
@@ -945,11 +945,6 @@
         "name": "IMICE AN-500 Wireless Keyboard Mouse Combo",
         "price_bdt": 1700,
         "url": "https://www.startech.com.bd/imice-an-500-wireless-combo"
-      },
-      {
-        "name": "IMICE AN-350 Gaming Keyboard Mouse Combo",
-        "price_bdt": 1350,
-        "url": "https://www.startech.com.bd/imice-an-350-gaming-combo"
       },
       {
         "name": "Redragon BM-4062 Wired Mouse",
@@ -1020,6 +1015,11 @@
         "name": "Havit MS40 Mouse",
         "price_bdt": 450,
         "url": "https://www.startech.com.bd/havit-ms40-mouse"
+      },
+      {
+        "name": "Havit HV-MS626GT Optical Wireless Mouse",
+        "price_bdt": 500,
+        "url": "https://www.startech.com.bd/havit-hv-ms626gt-wireless-mouse"
       }
     ]
   }
