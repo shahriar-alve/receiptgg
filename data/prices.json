@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T15:21:29.200461+00:00",
+  "updated_at": "2026-11-30T18:51:54.007956+00:00",
   "source": "startech.com.bd",
   "categories": {
     "processor": [
@@ -15,12 +15,12 @@
       },
       {
         "name": "AMD Ryzen 5 2400G Desktop Processor with Radeon RX Vega 11 Graphics",
-        "price_bdt": 5900,
+        "price_bdt": 5799,
         "url": "https://www.startech.com.bd/amd-ryzen-5-2400g-processor"
       },
       {
         "name": "AMD Ryzen 5 Pro 2400GE Desktop Processor with Radeon RX Vega 11 Graphics",
-        "price_bdt": 5900,
+        "price_bdt": 5699,
         "url": "https://www.startech.com.bd/amd-ryzen-5-pro-2400ge-processor"
       },
       {
@@ -50,7 +50,7 @@
       },
       {
         "name": "Intel 10th Gen Core i3 10100 Processor",
-        "price_bdt": 9400,
+        "price_bdt": 9200,
         "url": "https://www.startech.com.bd/intel-core-i3-10100-processor"
       },
       {
@@ -90,7 +90,7 @@
       },
       {
         "name": "AMD Ryzen 5 5600X Processor",
-        "price_bdt": 13500,
+        "price_bdt": 13400,
         "url": "https://www.startech.com.bd/amd-ryzen-5-5600x-processor"
       },
       {
@@ -234,7 +234,7 @@
       },
       {
         "name": "GIGABYTE B450M K AMD AM4 Micro ATX Motherboard",
-        "price_bdt": 9000,
+        "price_bdt": 8399,
         "url": "https://www.startech.com.bd/gigabyte-b450m-k-motherboard"
       },
       {
@@ -311,7 +311,7 @@
     "ram": [
       {
         "name": "Addlink Spider S4 8GB DDR4 3200MHz Desktop RAM",
-        "price_bdt": 7500,
+        "price_bdt": 7200,
         "url": "https://www.startech.com.bd/addlink-spider-s4-8gb-3200mhz-ram"
       },
       {
@@ -331,12 +331,12 @@
       },
       {
         "name": "Netac Shadow III 8GB DDR4 3200MHz Desktop RAM",
-        "price_bdt": 7950,
+        "price_bdt": 7699,
         "url": "https://www.startech.com.bd/netac-shadow-iii-8gb-ddr4-3200mhz-ram"
       },
       {
         "name": "AITC Kingsman Innovator 8GB DDR4 3200MHz Desktop RAM Black",
-        "price_bdt": 7200,
+        "price_bdt": 7100,
         "url": "https://www.startech.com.bd/aitc-kingsman-innovator-8gb-ddr4-3200mhz-ram"
       },
       {
@@ -386,7 +386,7 @@
       },
       {
         "name": "KingBank KJXB 8GB DDR4 3200MHz Desktop RAM",
-        "price_bdt": 7300,
+        "price_bdt": 7100,
         "url": "https://www.startech.com.bd/kingbank-kjxb-8gb-ddr4-ram"
       },
       {
@@ -458,7 +458,7 @@
       },
       {
         "name": "Netac SA500 256GB 2.5-inch SATAIII SSD",
-        "price_bdt": 4400,
+        "price_bdt": 4350,
         "url": "https://www.startech.com.bd/netac-sa500-256-gb-ssd"
       },
       {
@@ -753,19 +753,24 @@
         "url": "https://www.startech.com.bd/dahua-dhi-lm19-l200n-monitor"
       },
       {
+        "name": "Alimoto 22C 21.5\" 100Hz FHD IPS Monitor",
+        "price_bdt": 7550,
+        "url": "https://www.startech.com.bd/alimoto-22c-fhd-monitor"
+      },
+      {
         "name": "Dahua DHI-LM22-A201YF 21.45\" IPS Full HD 100Hz Monitor",
         "price_bdt": 8499,
         "url": "https://www.startech.com.bd/dahua-dhi-lm22-a201yf-100hz-monitor"
       },
       {
         "name": "Eurovision EV-GT2200 21.45\" 100Hz FHD Monitor",
-        "price_bdt": 7699,
+        "price_bdt": 7300,
         "url": "https://www.startech.com.bd/eurovision-ev-gt2200-22-inch-monitor"
       },
       {
-        "name": "Alimoto 22C 21.5\" 100Hz FHD IPS Monitor",
-        "price_bdt": 7999,
-        "url": "https://www.startech.com.bd/alimoto-22c-fhd-monitor"
+        "name": "Dahua DHI-LM22-B201 21.5\" IPS 120Hz FHD Monitor",
+        "price_bdt": 8799,
+        "url": "https://www.startech.com.bd/dahua-dhi-lm22-b201-120hz-monitor"
       },
       {
         "name": "Value-Top X22IFR100 21.5\" 100Hz FHD IPS Monitor",
@@ -773,49 +778,44 @@
         "url": "https://www.startech.com.bd/value-top-x22ifr100-monitor"
       },
       {
+        "name": "Lenovo D19-10 18.5 Inch HD HDMI VGA Monitor",
+        "price_bdt": 8100,
+        "url": "https://www.startech.com.bd/lenovo-d19-10-wled-monitor"
+      },
+      {
+        "name": "Hikvision DS-D5022F2-CBD 21.5\" 100Hz Full HD IPS Monitor",
+        "price_bdt": 8199,
+        "url": "https://www.startech.com.bd/hikvision-ds-d5022f2-cbd-monitor"
+      },
+      {
         "name": "Eurovision EV-GT2200A 21.45\" 100Hz FHD Monitor",
-        "price_bdt": 7799,
+        "price_bdt": 7299,
         "url": "https://www.startech.com.bd/eurovision-ev-gt2200a-22-inch-monitor"
       },
       {
         "name": "PC Power PCGMX22F120B 21.45\" IPS FHD 120Hz Monitor",
-        "price_bdt": 8300,
+        "price_bdt": 7999,
         "url": "https://www.startech.com.bd/pc-power-pcgmx22f120b-monitor"
       },
       {
+        "name": "Dahua DHI-LM22-B201S 21.5\" IPS 120Hz FHD Monitor",
+        "price_bdt": 8900,
+        "url": "https://www.startech.com.bd/dahua-dhi-lm22-b201s-120hz-monitor"
+      },
+      {
         "name": "GEESUU BAFANG M215LF2 21.5\" 100Hz FHD IPS Monitor",
-        "price_bdt": 8999,
+        "price_bdt": 7799,
         "url": "https://www.startech.com.bd/geesuu-bafang-21-5-inch-100hz-monitor"
       },
       {
-        "name": "PC Power PCGMX22F120W 21.45\" IPS FHD 120Hz Monitor",
-        "price_bdt": 8199,
-        "url": "https://www.startech.com.bd/pc-power-pcgmx22f120w-monitor"
-      },
-      {
-        "name": "Dahua DHI-LM22-A220 21.45\" 144Hz FHD VA Monitor",
-        "price_bdt": 7999,
-        "url": "https://www.startech.com.bd/dahua-dhi-lm22-a220-fhd-monitor"
-      },
-      {
-        "name": "Lenovo D19-10 18.5 Inch HD HDMI VGA Monitor",
-        "price_bdt": 8500,
-        "url": "https://www.startech.com.bd/lenovo-d19-10-wled-monitor"
-      },
-      {
-        "name": "Dahua DHI-LM22-A201YW 21.45\" IPS FHD 100Hz Monitor",
-        "price_bdt": 8400,
-        "url": "https://www.startech.com.bd/dahua-dhi-lm22-a201yw-monitor"
-      },
-      {
-        "name": "Aiwa MF2219-V 21.45\" IPS FHD 100Hz Monitor",
+        "name": "Dahua DHI-LM22-B201SW 21.5\" IPS 120Hz FHD Monitor White",
         "price_bdt": 8999,
-        "url": "https://www.startech.com.bd/aiwa-mf2219-v-100hz-monitor"
+        "url": "https://www.startech.com.bd/dahua-dhi-lm22-b201sw-monitor-white"
       },
       {
-        "name": "PC Power PCGM-King22 21.45\" IPS FHD 100Hz Monitor White",
-        "price_bdt": 9000,
-        "url": "https://www.startech.com.bd/pc-power-pcgm-king22-monitor-white"
+        "name": "PC Power PCGMX22F120W 21.45\" IPS FHD 120Hz Monitor",
+        "price_bdt": 7999,
+        "url": "https://www.startech.com.bd/pc-power-pcgmx22f120w-monitor"
       }
     ],
     "keyboard": [
@@ -826,7 +826,7 @@
       },
       {
         "name": "Fantech GO K211 Bangla Keyboard",
-        "price_bdt": 400,
+        "price_bdt": 49,
         "url": "https://www.startech.com.bd/fantech-go-k211-bangla-keyboard"
       },
       {
@@ -906,7 +906,7 @@
       },
       {
         "name": "T-WOLF T15 104 Keys USB Wired Keyboard",
-        "price_bdt": 349,
+        "price_bdt": 570,
         "url": "https://www.startech.com.bd/t-wolf-t15-wired-keyboard"
       },
       {
@@ -998,12 +998,12 @@
       },
       {
         "name": "T-WOLF G580 Wired Mouse With Grip Tape",
-        "price_bdt": 350,
+        "price_bdt": 450,
         "url": "https://www.startech.com.bd/t-wolf-g580-wired-mouse"
       },
       {
         "name": "Xtrike Me GM-110 Wired RGB Gaming Mouse",
-        "price_bdt": 450,
+        "price_bdt": 350,
         "url": "https://www.startech.com.bd/xtrike-me-gm-110-gaming-mouse"
       },
       {
