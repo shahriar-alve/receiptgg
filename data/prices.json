@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T06:47:02.635640+00:00",
+  "updated_at": "2026-12-04T14:35:16.930059+00:00",
   "source": "startech.com.bd",
   "categories": {
     "processor": [
@@ -303,9 +303,9 @@
         "url": "https://www.startech.com.bd/msi-h410m-a-pro-motherboard"
       },
       {
-        "name": "GIGABYTE H610M H DDR4 Micro ATX Motherboard",
-        "price_bdt": 10900,
-        "url": "https://www.startech.com.bd/gigabyte-h610m-h-ddr4-motherboard"
+        "name": "MSI PRO H610M-G DDR5 mATX Motherboard",
+        "price_bdt": 10700,
+        "url": "https://www.startech.com.bd/msi-pro-h610m-g-ddr5-motherboard"
       }
     ],
     "ram": [
@@ -540,7 +540,7 @@
       },
       {
         "name": "Gamdias AURA GP300 300W Power Supply",
-        "price_bdt": 1650,
+        "price_bdt": 1850,
         "url": "https://www.startech.com.bd/gamdias-aura-gp300-power-supply"
       },
       {
@@ -826,7 +826,7 @@
       },
       {
         "name": "Fantech GO K211 Bangla Keyboard",
-        "price_bdt": 49,
+        "price_bdt": 400,
         "url": "https://www.startech.com.bd/fantech-go-k211-bangla-keyboard"
       },
       {
