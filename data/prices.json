@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T15:28:19.744855+00:00",
+  "updated_at": "2026-12-07T18:55:29.053011+00:00",
   "source": "startech.com.bd",
   "categories": {
     "processor": [
@@ -539,11 +539,6 @@
         "url": "https://www.startech.com.bd/1stplayer-ps-300fk-power-supply"
       },
       {
-        "name": "Gamdias AURA GP300 300W Power Supply",
-        "price_bdt": 1850,
-        "url": "https://www.startech.com.bd/gamdias-aura-gp300-power-supply"
-      },
-      {
         "name": "Ocypus BETA P600S 600W Non Modular ATX Power Supply",
         "price_bdt": 2650,
         "url": "https://www.startech.com.bd/ocypus-beta-p600s-600w-power-supply"
@@ -612,6 +607,11 @@
         "name": "Cougar SC550 550W 80+ EU Standard Certified Power Supply",
         "price_bdt": 4800,
         "url": "https://www.startech.com.bd/cougar-sc550-550w-power-supply"
+      },
+      {
+        "name": "OCPC ENERGIA BZ550 550W 80+ Bronze ATX Power Supply",
+        "price_bdt": 4800,
+        "url": "https://www.startech.com.bd/ocpc-energia-bz550-power-supply"
       }
     ],
     "casing": [
@@ -754,7 +754,7 @@
       },
       {
         "name": "Alimoto 22C 21.5\" 100Hz FHD IPS Monitor",
-        "price_bdt": 7999,
+        "price_bdt": 7550,
         "url": "https://www.startech.com.bd/alimoto-22c-fhd-monitor"
       },
       {
@@ -764,7 +764,7 @@
       },
       {
         "name": "Eurovision EV-GT2200 21.45\" 100Hz FHD Monitor",
-        "price_bdt": 7699,
+        "price_bdt": 7300,
         "url": "https://www.startech.com.bd/eurovision-ev-gt2200-22-inch-monitor"
       },
       {
@@ -779,22 +779,22 @@
       },
       {
         "name": "Lenovo D19-10 18.5 Inch HD HDMI VGA Monitor",
-        "price_bdt": 8500,
+        "price_bdt": 8100,
         "url": "https://www.startech.com.bd/lenovo-d19-10-wled-monitor"
       },
       {
         "name": "Hikvision DS-D5022F2-CBD 21.5\" 100Hz Full HD IPS Monitor",
-        "price_bdt": 8499,
+        "price_bdt": 8199,
         "url": "https://www.startech.com.bd/hikvision-ds-d5022f2-cbd-monitor"
       },
       {
         "name": "Eurovision EV-GT2200A 21.45\" 100Hz FHD Monitor",
-        "price_bdt": 7799,
+        "price_bdt": 7299,
         "url": "https://www.startech.com.bd/eurovision-ev-gt2200a-22-inch-monitor"
       },
       {
         "name": "PC Power PCGMX22F120B 21.45\" IPS FHD 120Hz Monitor",
-        "price_bdt": 8199,
+        "price_bdt": 7999,
         "url": "https://www.startech.com.bd/pc-power-pcgmx22f120b-monitor"
       },
       {
@@ -814,7 +814,7 @@
       },
       {
         "name": "PC Power PCGMX22F120W 21.45\" IPS FHD 120Hz Monitor",
-        "price_bdt": 8199,
+        "price_bdt": 7999,
         "url": "https://www.startech.com.bd/pc-power-pcgmx22f120w-monitor"
       }
     ],
