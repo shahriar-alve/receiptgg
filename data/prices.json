@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T17:58:02.020798+00:00",
+  "updated_at": "2026-12-09T20:23:41.831890+00:00",
   "source": "startech.com.bd",
   "categories": {
     "processor": [
@@ -121,6 +121,11 @@
         "url": "https://www.startech.com.bd/peladn-geforce-kaitian-gt-730-4gd3-graphics-card"
       },
       {
+        "name": "ZOTAC GAMING GeForce RTX 5060 Twin Edge OC 8GB GDDR7 Graphics Card",
+        "price_bdt": 70900,
+        "url": "https://www.startech.com.bd/zotac-gaming-geforce-rtx-5060-twin-edge-oc-graphics-card"
+      },
+      {
         "name": "AFOX NVIDIA GeForce GT 710 2GB GDDR3 Graphics Card",
         "price_bdt": 6500,
         "url": "https://www.startech.com.bd/afox-gt-710-2gb-graphics-card"
@@ -199,11 +204,6 @@
         "name": "AFOX NVIDIA GeForce GTX 750 Ti 4GB GDDR5 Graphics Card",
         "price_bdt": 18000,
         "url": "https://www.startech.com.bd/afox-gtx-750-ti-4gb-graphics-card"
-      },
-      {
-        "name": "ARKTEK AMD Radeon RX 550 8GB GDDR5 Graphics Card",
-        "price_bdt": 18200,
-        "url": "https://www.startech.com.bd/arktek-amd-radeon-rx-550-8gb-graphics-card"
       }
     ],
     "motherboard": [
@@ -728,11 +728,6 @@
         "url": "https://www.startech.com.bd/gigasonic-rb-g185s-300c-monitor"
       },
       {
-        "name": "Gigasonic RB-G20S-400C 20 Inch HD LED Monitor",
-        "price_bdt": 5200,
-        "url": "https://www.startech.com.bd/gigasonic-rb-g20s-400c-monitor"
-      },
-      {
         "name": "Gigasonic RB-G215S-400C 21.5\" FHD LED Monitor",
         "price_bdt": 6400,
         "url": "https://www.startech.com.bd/gigasonic-rb-g215s-400c-monitor"
@@ -816,6 +811,11 @@
         "name": "PC Power PCGMX22F120W 21.45\" IPS FHD 120Hz Monitor",
         "price_bdt": 7999,
         "url": "https://www.startech.com.bd/pc-power-pcgmx22f120w-monitor"
+      },
+      {
+        "name": "Dahua DHI-LM22-A220 21.45\" 144Hz FHD VA Monitor",
+        "price_bdt": 8450,
+        "url": "https://www.startech.com.bd/dahua-dhi-lm22-a220-fhd-monitor"
       }
     ],
     "keyboard": [
