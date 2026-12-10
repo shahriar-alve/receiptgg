@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T20:23:41.831890+00:00",
+  "updated_at": "2026-12-10T22:16:13.569070+00:00",
   "source": "startech.com.bd",
   "categories": {
     "processor": [
@@ -84,6 +84,11 @@
         "url": "https://www.startech.com.bd/intel-core-i5-11400f-11th-gen-processor"
       },
       {
+        "name": "Intel Core i3-12100 12th Gen Alder Lake Processor",
+        "price_bdt": 13200,
+        "url": "https://www.startech.com.bd/intel-core-i3-12100-12th-gen-alder-lake-processor"
+      },
+      {
         "name": "AMD Ryzen 5 8500G Processor with Radeon Graphics",
         "price_bdt": 13400,
         "url": "https://www.startech.com.bd/amd-ryzen-5-8500g-processor"
@@ -97,11 +102,6 @@
         "name": "AMD Ryzen 5 5600X Processor",
         "price_bdt": 13400,
         "url": "https://www.startech.com.bd/amd-ryzen-5-5600x-processor"
-      },
-      {
-        "name": "AMD Ryzen 5 7500F Processor",
-        "price_bdt": 13700,
-        "url": "https://www.startech.com.bd/amd-ryzen-5-7500f-processor"
       }
     ],
     "graphics-card": [
@@ -119,11 +119,6 @@
         "name": "PELADN GeForce KaiTian GT 730 4GB GDDR3 Graphics Card",
         "price_bdt": 5999,
         "url": "https://www.startech.com.bd/peladn-geforce-kaitian-gt-730-4gd3-graphics-card"
-      },
-      {
-        "name": "ZOTAC GAMING GeForce RTX 5060 Twin Edge OC 8GB GDDR7 Graphics Card",
-        "price_bdt": 70900,
-        "url": "https://www.startech.com.bd/zotac-gaming-geforce-rtx-5060-twin-edge-oc-graphics-card"
       },
       {
         "name": "AFOX NVIDIA GeForce GT 710 2GB GDDR3 Graphics Card",
@@ -204,6 +199,11 @@
         "name": "AFOX NVIDIA GeForce GTX 750 Ti 4GB GDDR5 Graphics Card",
         "price_bdt": 18000,
         "url": "https://www.startech.com.bd/afox-gtx-750-ti-4gb-graphics-card"
+      },
+      {
+        "name": "ARKTEK AMD Radeon RX 550 8GB GDDR5 Graphics Card",
+        "price_bdt": 18200,
+        "url": "https://www.startech.com.bd/arktek-amd-radeon-rx-550-8gb-graphics-card"
       }
     ],
     "motherboard": [
@@ -335,6 +335,11 @@
         "url": "https://www.startech.com.bd/aitc-kingsman-innovator-8gb-ddr4-3200mhz-ram"
       },
       {
+        "name": "Addlink Spider S4 8GB DDR4 3200MHz Desktop RAM",
+        "price_bdt": 7200,
+        "url": "https://www.startech.com.bd/addlink-spider-s4-8gb-3200mhz-ram"
+      },
+      {
         "name": "Huadisk 8GB DDR4 3200MHz Desktop RAM",
         "price_bdt": 6899,
         "url": "https://www.startech.com.bd/huadisk-8gb-ddr4-3200mhz-ram"
@@ -390,11 +395,6 @@
         "url": "https://www.startech.com.bd/team-t-create-expert-8gb-ddr4-ram"
       },
       {
-        "name": "Addlink Spider S4 8GB DDR4 3200MHz Desktop RAM",
-        "price_bdt": 7200,
-        "url": "https://www.startech.com.bd/addlink-spider-s4-8gb-3200mhz-ram"
-      },
-      {
         "name": "OCPC X3 RGB DDR4 3200MHz 8GB Desktop RAM",
         "price_bdt": 8699,
         "url": "https://www.startech.com.bd/ocpc-x3-rgb-ddr4-3200mhz-8gb-ram"
@@ -437,14 +437,14 @@
         "url": "https://www.startech.com.bd/ocpc-xtl-200-128gb-ssd"
       },
       {
-        "name": "TEAM GX2 2.5\" SATA 128GB SSD",
-        "price_bdt": 150,
-        "url": "https://www.startech.com.bd/team-gx2-128gb-ssd"
-      },
-      {
         "name": "Netac N930ES 128GB M.2 NVMe PCIe 2242 SSD",
         "price_bdt": 3800,
         "url": "https://www.startech.com.bd/netac-n930es-128gb-m-2-nvme-pcie-ssd"
+      },
+      {
+        "name": "OCPC MFL-300 128GB M.2 NVMe SSD",
+        "price_bdt": 4600,
+        "url": "https://www.startech.com.bd/ocpc-mfl-300-128gb-ssd"
       },
       {
         "name": "Netac SA500 256GB 2.5-inch SATAIII SSD",
@@ -559,11 +559,6 @@
         "url": "https://www.startech.com.bd/ocypus-beta-p400-400w-power-supply"
       },
       {
-        "name": "T-Wolf PHANTOM P650 ATX 650W Power Supply",
-        "price_bdt": 49,
-        "url": "https://www.startech.com.bd/t-wolf-phantom-p650-power-supply"
-      },
-      {
         "name": "Antec META V350 350W Power Supply",
         "price_bdt": 2750,
         "url": "https://www.startech.com.bd/antec-meta-v350-power-supply"
@@ -612,6 +607,11 @@
         "name": "OCPC ENERGIA BZ550 550W 80+ Bronze ATX Power Supply",
         "price_bdt": 4800,
         "url": "https://www.startech.com.bd/ocpc-energia-bz550-power-supply"
+      },
+      {
+        "name": "Ocypus DELTA P650S 650W 80+ BRONZE ATX Power Supply",
+        "price_bdt": 4999,
+        "url": "https://www.startech.com.bd/ocypus-delta-p650s-650w-power-supply"
       }
     ],
     "casing": [
@@ -642,12 +642,12 @@
       },
       {
         "name": "Value-Top T861 Micro ATX Casing With PSU",
-        "price_bdt": 2400,
+        "price_bdt": 2750,
         "url": "https://www.startech.com.bd/value-top-t861-casing"
       },
       {
         "name": "Value-Top T862 Micro ATX Casing With PSU",
-        "price_bdt": 2400,
+        "price_bdt": 2550,
         "url": "https://www.startech.com.bd/value-top-t862-casing"
       },
       {
@@ -672,7 +672,7 @@
       },
       {
         "name": "Value-Top V200 Micro ATX Casing With PSU",
-        "price_bdt": 2400,
+        "price_bdt": 2700,
         "url": "https://www.startech.com.bd/value-top-v200-micro-atx-casing"
       },
       {
@@ -820,206 +820,206 @@
     ],
     "keyboard": [
       {
-        "name": "Meetion MT-K9320 Waterproof Backlit Gaming Keyboard",
-        "price_bdt": 799,
-        "url": "https://www.startech.com.bd/meetion-mt-k9320-gaming-keyboard"
-      },
-      {
-        "name": "Havit KB866L Multi-function Backlit Membrane Gaming Keyboard",
-        "price_bdt": 970,
-        "url": "https://www.startech.com.bd/havit-kb866l-gaming-keyboard"
-      },
-      {
-        "name": "Fantech Shikari K515 Gaming Keyboard",
-        "price_bdt": 950,
-        "url": "https://www.startech.com.bd/fantech-shikari-k515-gaming-keyboard"
-      },
-      {
-        "name": "Inphic K2 RGB Gaming keyboard",
-        "price_bdt": 1100,
-        "url": "https://www.startech.com.bd/inphic-k2-gaming-keyboard"
-      },
-      {
-        "name": "Havit KB488L Multi-Function Backlit Gaming Keyboard",
-        "price_bdt": 999,
-        "url": "https://www.startech.com.bd/havit-kb488l-multi-function-backlit-keyboard"
-      },
-      {
-        "name": "Xtrike Me KB-309 Wired Backlit Gaming Keyboard",
-        "price_bdt": 899,
-        "url": "https://www.startech.com.bd/xtrike-me-kb-309-gaming-keyboard"
-      },
-      {
-        "name": "Havit KB838L Multi-function RGB Backlit Gaming Keyboard",
-        "price_bdt": 1149,
-        "url": "https://www.startech.com.bd/havit-kb838l-gaming-keyboard"
-      },
-      {
-        "name": "Havit KB876L USB Multi-Function Backlit Gaming Keyboard",
-        "price_bdt": 1150,
-        "url": "https://www.startech.com.bd/havit-kb876l-multi-function-backlit-gaming-keyboard"
-      },
-      {
-        "name": "Rapoo V50S Wired Gaming Keyboard",
-        "price_bdt": 1450,
-        "url": "https://www.startech.com.bd/rapoo-v50s-gaming-keyboard"
-      },
-      {
-        "name": "Rapoo V50S-98 Wired Gaming Keyboard",
-        "price_bdt": 1450,
-        "url": "https://www.startech.com.bd/rapoo-v50s-98-gaming-keyboard"
-      },
-      {
-        "name": "Xtrike Me KB-418 Wired Backlit Gaming Keyboard",
-        "price_bdt": 1199,
-        "url": "https://www.startech.com.bd/xtrike-me-kb-418-gaming-keyboard"
-      },
-      {
-        "name": "Fantech ATOM61 MK211 Mechanical Gaming Keyboard",
-        "price_bdt": 1500,
-        "url": "https://www.startech.com.bd/fantech-atom61-mk211-mechanical-keyboard"
-      },
-      {
-        "name": "MSI FORGE GK100 Wired RGB Gaming Keyboard",
-        "price_bdt": 1800,
-        "url": "https://www.startech.com.bd/msi-forge-gk100-keyboard"
-      },
-      {
-        "name": "Xtrike Me KB-512 A Wired Gaming Keyboard",
-        "price_bdt": 1250,
-        "url": "https://www.startech.com.bd/xtrike-me-kb-512-a-keyboard"
-      },
-      {
-        "name": "Xtrike Me GK-916 Wired Mechanical Gaming Keyboard",
-        "price_bdt": 1450,
-        "url": "https://www.startech.com.bd/xtrike-me-gk-916-keyboard"
-      },
-      {
         "name": "Fantech GO K211 Bangla Keyboard",
         "price_bdt": 400,
         "url": "https://www.startech.com.bd/fantech-go-k211-bangla-keyboard"
       },
       {
-        "name": "Thunderobot KG3089R Red Switch Mechanical Gaming Keyboard",
-        "price_bdt": 1999,
-        "url": "https://www.startech.com.bd/thunderobot-kg3089r-keyboard"
+        "name": "Havit KB271 USB Exquisite Keyboard with Bangla",
+        "price_bdt": 449,
+        "url": "https://www.startech.com.bd/havit-kb271-usb-exquisite-keyboard"
       },
       {
-        "name": "AJAZZ NK68 V2 Wired RGB Hot Swappable Mechanical Keyboard",
-        "price_bdt": 1850,
-        "url": "https://www.startech.com.bd/ajazz-nk68-v2-wired-keyboard"
+        "name": "Havit KB2006 Pro USB Wired Keyboard",
+        "price_bdt": 400,
+        "url": "https://www.startech.com.bd/havit-kb2006-pro-usb-keyboard"
       },
       {
-        "name": "Havit HV-KB501CM 4 in 1 Gaming Combo",
-        "price_bdt": 2050,
-        "url": "https://www.startech.com.bd/havit-hv-kb501cm-gaming-combo"
+        "name": "PC Power PCGKY601 Wired Keyboard with Bangla",
+        "price_bdt": 420,
+        "url": "https://www.startech.com.bd/pc-power-pcgky601-office-keyboard"
       },
       {
-        "name": "AULA S500 Wired Gaming Mechanical Keyboard",
-        "price_bdt": 2100,
-        "url": "https://www.startech.com.bd/aula-s500-mechanical-keyboard"
+        "name": "PC Power 604 Wired Keyboard with Bangla",
+        "price_bdt": 399,
+        "url": "https://www.startech.com.bd/pc-power-604-office-keyboard"
+      },
+      {
+        "name": "Havit KB241 USB Wired Keyboard",
+        "price_bdt": 470,
+        "url": "https://www.startech.com.bd/havit-kb241-keyboard"
+      },
+      {
+        "name": "T-WOLF K220 Wired Keyboard with Bangla",
+        "price_bdt": 450,
+        "url": "https://www.startech.com.bd/t-wolf-k220-wired-keyboard"
+      },
+      {
+        "name": "PC Power 602 Wired Keyboard with Bangla",
+        "price_bdt": 500,
+        "url": "https://www.startech.com.bd/pc-power-602-wired-office-keyboard"
+      },
+      {
+        "name": "HAVIT KB224 USB Mini Keyboard",
+        "price_bdt": 600,
+        "url": "https://www.startech.com.bd/havit-kb224-usb-mini-keyboard"
+      },
+      {
+        "name": "Jedel K26 Wired Keyboard",
+        "price_bdt": 399,
+        "url": "https://www.startech.com.bd/jedel-k26-wired-keyboard"
+      },
+      {
+        "name": "Havit KB249 Wired Keyboard with Bangla",
+        "price_bdt": 549,
+        "url": "https://www.startech.com.bd/havit-kb249-wired-keyboard"
+      },
+      {
+        "name": "PC Power 603 Wired Keyboard with Bangla",
+        "price_bdt": 500,
+        "url": "https://www.startech.com.bd/pc-power-603-wired-office-keyboard"
+      },
+      {
+        "name": "PC Power PCK-161 Wired Keyboard with Bangla",
+        "price_bdt": 570,
+        "url": "https://www.startech.com.bd/pc-power-pck-161-wired-keyboard"
+      },
+      {
+        "name": "Meetion MT-K200 Wired Keyboard with Bangla",
+        "price_bdt": 650,
+        "url": "https://www.startech.com.bd/meetion-mt-k200-wired-keyboard"
+      },
+      {
+        "name": "Meetion MT-K400 Mini Wired Keyboard with Bangla",
+        "price_bdt": 650,
+        "url": "https://www.startech.com.bd/meetion-mt-k400-mini-keyboard"
+      },
+      {
+        "name": "Meetion MT-K300 Wired Keyboard with Bangla",
+        "price_bdt": 660,
+        "url": "https://www.startech.com.bd/meetion-mt-k300-wired-keyboard"
+      },
+      {
+        "name": "T-WOLF T15 104 Keys USB Wired Keyboard",
+        "price_bdt": 570,
+        "url": "https://www.startech.com.bd/t-wolf-t15-wired-keyboard"
+      },
+      {
+        "name": "Redragon BK-7543 Keyboard with Bangla",
+        "price_bdt": 599,
+        "url": "https://www.startech.com.bd/redragon-bk-7543-keyboard-with-bangla"
+      },
+      {
+        "name": "Rapoo NK2600 Spill- Resistant Wired Keyboard with Bangla",
+        "price_bdt": 700,
+        "url": "https://www.startech.com.bd/rapoo-nk2600-wired-keyboard"
+      },
+      {
+        "name": "Meetion MT-K410 Wired Ultra Thin Keyboard with Bangla",
+        "price_bdt": 599,
+        "url": "https://www.startech.com.bd/meetion-mt-k410-wired-keyboard"
       }
     ],
     "mouse": [
+      {
+        "name": "Meetion MT-M360 USB Wired Mouse",
+        "price_bdt": 249,
+        "url": "https://www.startech.com.bd/meetion-mt-m360-usb-wired-mouse"
+      },
+      {
+        "name": "T-WOLF V13 Wired Mouse",
+        "price_bdt": 300,
+        "url": "https://www.startech.com.bd/t-wolf-v13-wired-mouse"
+      },
+      {
+        "name": "Havit HV-MS753 Optical Mouse",
+        "price_bdt": 310,
+        "url": "https://www.startech.com.bd/havit-hv-ms753-mouse"
+      },
+      {
+        "name": "Redragon BM-4125 Wired Mouse",
+        "price_bdt": 350,
+        "url": "https://www.startech.com.bd/redragon-bm-4125-wired-mouse"
+      },
+      {
+        "name": "Redragon BM-4062 Wired Mouse",
+        "price_bdt": 375,
+        "url": "https://www.startech.com.bd/redragon-bm-4062-wired-mouse"
+      },
+      {
+        "name": "Mofii M13S Wired Mouse",
+        "price_bdt": 375,
+        "url": "https://www.startech.com.bd/mofii-m13s-wired-mouse"
+      },
+      {
+        "name": "Rapoo N200 Wired Optical Mouse",
+        "price_bdt": 400,
+        "url": "https://www.startech.com.bd/rapoo-n200-wired-optical-mouse"
+      },
+      {
+        "name": "Pc Power PCM-315 Wired Mouse",
+        "price_bdt": 349,
+        "url": "https://www.startech.com.bd/pc-power-pcm-315-wired-mouse"
+      },
+      {
+        "name": "Pc Power PCM-316 Wired Mouse",
+        "price_bdt": 410,
+        "url": "https://www.startech.com.bd/pc-power-pcm-316-wired-mouse"
+      },
+      {
+        "name": "A4TECH OP-720 USB Wired Mouse",
+        "price_bdt": 425,
+        "url": "https://www.startech.com.bd/a4tech-op-720-usb-mouse"
+      },
+      {
+        "name": "A4TECH OP-330 USB Wired Mouse",
+        "price_bdt": 425,
+        "url": "https://www.startech.com.bd/a4tech-op-330-usb-wired-mouse"
+      },
+      {
+        "name": "Logitech B100 Optical USB Mouse",
+        "price_bdt": 430,
+        "url": "https://www.startech.com.bd/Logitech-B100-Optical-USB-Mouse-new"
+      },
+      {
+        "name": "Logitech M90 USB Mouse",
+        "price_bdt": 430,
+        "url": "https://www.startech.com.bd/logitech-m90-mouse"
+      },
+      {
+        "name": "Havit MS72 Cool RGB LED USB Gaming Mouse Black",
+        "price_bdt": 430,
+        "url": "https://www.startech.com.bd/havit-ms72-cool-mouse"
+      },
+      {
+        "name": "T-WOLF G580 Wired Mouse With Grip Tape",
+        "price_bdt": 450,
+        "url": "https://www.startech.com.bd/t-wolf-g580-wired-mouse"
+      },
       {
         "name": "Xtrike Me GM-110 Wired RGB Gaming Mouse",
         "price_bdt": 350,
         "url": "https://www.startech.com.bd/xtrike-me-gm-110-gaming-mouse"
       },
       {
-        "name": "Inphic W1s Wired Office Mouse",
+        "name": "Pc Power PCM-378 Wired Mouse",
+        "price_bdt": 450,
+        "url": "https://www.startech.com.bd/pc-power-pcm-378-wired-mouse"
+      },
+      {
+        "name": "Havit MS40 Mouse",
+        "price_bdt": 450,
+        "url": "https://www.startech.com.bd/havit-ms40-mouse"
+      },
+      {
+        "name": "XO M7 2.4G Wireless Silent Mouse",
+        "price_bdt": 470,
+        "url": "https://www.startech.com.bd/xo-m7-wireless-silent-mouse"
+      },
+      {
+        "name": "Havit HV-MS626GT Optical Wireless Mouse",
         "price_bdt": 500,
-        "url": "https://www.startech.com.bd/inphic-w1s-mouse"
-      },
-      {
-        "name": "AJAZZ NJ05 Wired Gaming Mouse",
-        "price_bdt": 399,
-        "url": "https://www.startech.com.bd/ajazz-nj05-mouse"
-      },
-      {
-        "name": "Havit HV-MS1010 RGB Backlit Gaming Mouse",
-        "price_bdt": 620,
-        "url": "https://www.startech.com.bd/havit-hv-ms1010-gaming-mouse"
-      },
-      {
-        "name": "Xtrike Me GM-227 Wired Gaming Mouse",
-        "price_bdt": 650,
-        "url": "https://www.startech.com.bd/xtrike-me-gm-227-gaming-mouse"
-      },
-      {
-        "name": "Inphic M1 Wireless Mouse",
-        "price_bdt": 650,
-        "url": "https://www.startech.com.bd/inphic-m1-wireless-mouse"
-      },
-      {
-        "name": "Havit MS1029 RGB Wired Gaming Mouse",
-        "price_bdt": 680,
-        "url": "https://www.startech.com.bd/havit-ms1029-rgb-wired-gaming-mouse"
-      },
-      {
-        "name": "Fantech G13 Rhasta II Pro Gaming Mouse Black",
-        "price_bdt": 700,
-        "url": "https://www.startech.com.bd/fantech-g13-rhasta-ii-pro-gaming-mouse"
-      },
-      {
-        "name": "Xtrike Me GM-217 RGB Gaming Mouse",
-        "price_bdt": 550,
-        "url": "https://www.startech.com.bd/xtrike-me-gm-217-gaming-mouse"
-      },
-      {
-        "name": "Gamdias AURA GS3 Gaming Mouse",
-        "price_bdt": 750,
-        "url": "https://www.startech.com.bd/gamdias-aura-gs3-mouse"
-      },
-      {
-        "name": "AULA S35 Wired Gaming Mouse",
-        "price_bdt": 750,
-        "url": "https://www.startech.com.bd/aula-s35-gaming-mouse"
-      },
-      {
-        "name": "Fantech Raigor III WG12 Gaming Mouse",
-        "price_bdt": 800,
-        "url": "https://www.startech.com.bd/fantech-raigor-iii-wg12-gaming-mouse"
-      },
-      {
-        "name": "Fantech Kanata VX9 Gaming Mouse",
-        "price_bdt": 699,
-        "url": "https://www.startech.com.bd/fantech-kanata-vx9-gaming-mouse"
-      },
-      {
-        "name": "Inphic B1 RGB Wired Gaming Mouse",
-        "price_bdt": 800,
-        "url": "https://www.startech.com.bd/inphic-b1-mouse"
-      },
-      {
-        "name": "Havit MS1014 Wired RGB Gaming Mouse",
-        "price_bdt": 850,
-        "url": "https://www.startech.com.bd/havit-ms1014-wired-gaming-mouse"
-      },
-      {
-        "name": "Fantech WG10 Raigor II Wirless Gaming Mouse",
-        "price_bdt": 849,
-        "url": "https://www.startech.com.bd/fantech-wg10-raigor-ii-mouse"
-      },
-      {
-        "name": "Xtrike Me GM-226 RGB Gaming Mouse",
-        "price_bdt": 699,
-        "url": "https://www.startech.com.bd/xtrike-me-gm-226-gaming-mouse"
-      },
-      {
-        "name": "Inphic M8P Silent Wireless Mouse",
-        "price_bdt": 900,
-        "url": "https://www.startech.com.bd/inphic-m8p-wireless-mouse"
-      },
-      {
-        "name": "Havit Gamenote HV-MS1001S RGB Backlit Programmable Gaming Mouse",
-        "price_bdt": 950,
-        "url": "https://www.startech.com.bd/havit-gamenote-hv-ms1001s-rgb-gaming-mouse"
-      },
-      {
-        "name": "Inphic B8 Wired Office Mouse",
-        "price_bdt": 950,
-        "url": "https://www.startech.com.bd/inphic-b8-mouse"
+        "url": "https://www.startech.com.bd/havit-hv-ms626gt-wireless-mouse"
       }
     ]
   }
