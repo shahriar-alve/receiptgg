@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T23:08:34.885481+00:00",
+  "updated_at": "2026-12-12T21:53:35.996579+00:00",
   "source": "startech.com.bd",
   "categories": {
     "processor": [
@@ -12,6 +12,11 @@
         "name": "AMD Ryzen 3 2200G Quad-Core Processor With Radeon Vega 8 Graphics",
         "price_bdt": 3500,
         "url": "https://www.startech.com.bd/amd-ryzen-3-2200g-processor"
+      },
+      {
+        "name": "AMD Ryzen 5 Pro 4650G Processor with Radeon Graphics",
+        "price_bdt": 14999,
+        "url": "https://www.startech.com.bd/amd-ryzen-5-pro-4650g-processor"
       },
       {
         "name": "Intel Pentium Gold G6400 10th gen Coffee Lake Processor",
@@ -97,11 +102,6 @@
         "name": "Intel Core i3 12100T 12th Gen Alder Lake Processor",
         "price_bdt": 13400,
         "url": "https://www.startech.com.bd/intel-core-i3-12100t-12th-gen-processor"
-      },
-      {
-        "name": "AMD Ryzen 5 5600X Processor",
-        "price_bdt": 13400,
-        "url": "https://www.startech.com.bd/amd-ryzen-5-5600x-processor"
       }
     ],
     "graphics-card": [
@@ -112,7 +112,7 @@
       },
       {
         "name": "AFOX NVIDIA GeForce GT 610 2GB GDDR3 Graphics Card",
-        "price_bdt": 5500,
+        "price_bdt": 5300,
         "url": "https://www.startech.com.bd/afox-gt-610-2gb-graphics-card"
       },
       {
@@ -122,12 +122,12 @@
       },
       {
         "name": "AFOX NVIDIA GeForce GT 710 2GB GDDR3 Graphics Card",
-        "price_bdt": 6500,
+        "price_bdt": 6200,
         "url": "https://www.startech.com.bd/afox-gt-710-2gb-graphics-card"
       },
       {
         "name": "AFOX NVIDIA GeForce GT 710 2GB GDDR3 Graphics Card with Fan",
-        "price_bdt": 6500,
+        "price_bdt": 6200,
         "url": "https://www.startech.com.bd/afox-gt-710-2gb-graphics-card-with-fan"
       },
       {
@@ -152,7 +152,7 @@
       },
       {
         "name": "AFOX Radeon R7 350 2GB GDDR5 Single Fan Graphics Card",
-        "price_bdt": 9500,
+        "price_bdt": 8400,
         "url": "https://www.startech.com.bd/afox-radeon-r7-350-2gb-graphics-card"
       },
       {
@@ -177,7 +177,7 @@
       },
       {
         "name": "AFOX Radeon RX 550 4GB GDDR5 Dual Fan Graphics Card",
-        "price_bdt": 14500,
+        "price_bdt": 13800,
         "url": "https://www.startech.com.bd/afox-radeon-rx-550-4gb-dual-fan-graphics-card"
       },
       {
@@ -202,7 +202,7 @@
       },
       {
         "name": "ARKTEK AMD Radeon RX 550 8GB GDDR5 Graphics Card",
-        "price_bdt": 18200,
+        "price_bdt": 17900,
         "url": "https://www.startech.com.bd/arktek-amd-radeon-rx-550-8gb-graphics-card"
       }
     ],
@@ -224,7 +224,7 @@
       },
       {
         "name": "MSI A520M-A Pro AMD AM4 Micro-ATX Motherboard",
-        "price_bdt": 7600,
+        "price_bdt": 7450,
         "url": "https://www.startech.com.bd/msi-a520m-a-pro-motherboard"
       },
       {
@@ -386,7 +386,7 @@
       },
       {
         "name": "G.SKILL Aegis 8GB DDR4 3200Mhz Desktop RAM",
-        "price_bdt": 8300,
+        "price_bdt": 8200,
         "url": "https://www.startech.com.bd/g-skill-aegis-8gb-ddr4-3200mhz-desktop-ram"
       },
       {
@@ -401,7 +401,7 @@
       },
       {
         "name": "Corsair Vengeance LPX 8GB 3200MHz DDR4 Desktop RAM",
-        "price_bdt": 8100,
+        "price_bdt": 7800,
         "url": "https://www.startech.com.bd/corsair-vengeance-lpx-8gb-3200mhz"
       },
       {
@@ -433,7 +433,7 @@
       },
       {
         "name": "OCPC XTL-200 128GB SATA III SSD",
-        "price_bdt": 3600,
+        "price_bdt": 3300,
         "url": "https://www.startech.com.bd/ocpc-xtl-200-128gb-ssd"
       },
       {
@@ -443,7 +443,7 @@
       },
       {
         "name": "OCPC MFL-300 128GB M.2 NVMe SSD",
-        "price_bdt": 4600,
+        "price_bdt": 4400,
         "url": "https://www.startech.com.bd/ocpc-mfl-300-128gb-ssd"
       },
       {
@@ -493,7 +493,7 @@
       },
       {
         "name": "OCPC XTL-200 256GB SATA III SSD",
-        "price_bdt": 5600,
+        "price_bdt": 5200,
         "url": "https://www.startech.com.bd/ocpc-xtl-200-256gb-ssd"
       },
       {
@@ -535,7 +535,7 @@
       },
       {
         "name": "1STPlayer PS-300FK Non Modular Power Supply",
-        "price_bdt": 1700,
+        "price_bdt": 1449,
         "url": "https://www.startech.com.bd/1stplayer-ps-300fk-power-supply"
       },
       {
@@ -555,27 +555,27 @@
       },
       {
         "name": "Ocypus BETA P400 400W Non Modular ATX Power Supply",
-        "price_bdt": 2499,
+        "price_bdt": 2399,
         "url": "https://www.startech.com.bd/ocypus-beta-p400-400w-power-supply"
       },
       {
         "name": "Antec META V350 350W Power Supply",
-        "price_bdt": 2750,
+        "price_bdt": 2550,
         "url": "https://www.startech.com.bd/antec-meta-v350-power-supply"
       },
       {
         "name": "Ocypus BETA P500 500W Non Modular ATX Power Supply",
-        "price_bdt": 2999,
+        "price_bdt": 2899,
         "url": "https://www.startech.com.bd/ocypus-beta-p500-500w-power-supply"
       },
       {
         "name": "1STPLAYER FK 5.0 PS-500FK 500W Non-Modular ATX Power Supply",
-        "price_bdt": 2799,
+        "price_bdt": 2499,
         "url": "https://www.startech.com.bd/1stplayer-fk-5-0-500w-power-supply"
       },
       {
         "name": "Ocypus BETA P600 600W Non Modular ATX Power Supply",
-        "price_bdt": 3299,
+        "price_bdt": 3199,
         "url": "https://www.startech.com.bd/ocypus-beta-p600-600w-power-supply"
       },
       {
@@ -590,12 +590,12 @@
       },
       {
         "name": "1STPLAYER DK 5.0 PS-500AX 500W 80 PLUS BRONZE Non-Modular ATX Power Supply",
-        "price_bdt": 3700,
+        "price_bdt": 3400,
         "url": "https://www.startech.com.bd/1stplayer-dk-5-0-ps-500ax-non-modular-power-supply"
       },
       {
         "name": "DeepCool PF500X 500W 80 Plus Bronze Non-Modular ATX Power Supply",
-        "price_bdt": 4499,
+        "price_bdt": 3950,
         "url": "https://www.startech.com.bd/deepcool-pf500x-500w-power-supply"
       },
       {
@@ -605,7 +605,7 @@
       },
       {
         "name": "OCPC ENERGIA BZ550 550W 80+ Bronze ATX Power Supply",
-        "price_bdt": 4800,
+        "price_bdt": 4500,
         "url": "https://www.startech.com.bd/ocpc-energia-bz550-power-supply"
       },
       {
@@ -639,16 +639,6 @@
         "name": "MaxGreen H6 M-ATX Case with 200W Standard PSU",
         "price_bdt": 2500,
         "url": "https://www.startech.com.bd/maxgreen-h6-mid-tower-atx-case"
-      },
-      {
-        "name": "Value-Top T861 Micro ATX Casing With PSU",
-        "price_bdt": 2750,
-        "url": "https://www.startech.com.bd/value-top-t861-casing"
-      },
-      {
-        "name": "Value-Top T862 Micro ATX Casing With PSU",
-        "price_bdt": 2550,
-        "url": "https://www.startech.com.bd/value-top-t862-casing"
       },
       {
         "name": "MaxGreen Entice G1 Pro m-ATX Mid Tower Casing With PSU",
@@ -714,6 +704,16 @@
         "name": "T-Wolf Ice Cooler X5 ARGB  M-ATX Mid Tower Gaming Casing",
         "price_bdt": 2700,
         "url": "https://www.startech.com.bd/t-wolf-ice-cooler-x5-argb-gaming-casing"
+      },
+      {
+        "name": "T-Wolf NEOPULSE X3 RGB Mid Tower mATX Gaming Casing",
+        "price_bdt": 2750,
+        "url": "https://www.startech.com.bd/t-wolf-neopulse-x3-casing"
+      },
+      {
+        "name": "Golden Field 1715B Mid Tower Micro ATX Casing with PSU",
+        "price_bdt": 2800,
+        "url": "https://www.startech.com.bd/golden-field-1715b-micro-atx-casing-with-psu"
       }
     ],
     "monitor": [
@@ -754,17 +754,17 @@
       },
       {
         "name": "Dahua DHI-LM22-A201YF 21.45\" IPS Full HD 100Hz Monitor",
-        "price_bdt": 8499,
+        "price_bdt": 7999,
         "url": "https://www.startech.com.bd/dahua-dhi-lm22-a201yf-100hz-monitor"
       },
       {
         "name": "Eurovision EV-GT2200 21.45\" 100Hz FHD Monitor",
-        "price_bdt": 7300,
+        "price_bdt": 7200,
         "url": "https://www.startech.com.bd/eurovision-ev-gt2200-22-inch-monitor"
       },
       {
         "name": "Dahua DHI-LM22-B201 21.5\" IPS 120Hz FHD Monitor",
-        "price_bdt": 8399,
+        "price_bdt": 8199,
         "url": "https://www.startech.com.bd/dahua-dhi-lm22-b201-120hz-monitor"
       },
       {
@@ -779,17 +779,17 @@
       },
       {
         "name": "Hikvision DS-D5022F2-CBD 21.5\" 100Hz Full HD IPS Monitor",
-        "price_bdt": 8000,
+        "price_bdt": 7900,
         "url": "https://www.startech.com.bd/hikvision-ds-d5022f2-cbd-monitor"
       },
       {
         "name": "Eurovision EV-GT2200A 21.45\" 100Hz FHD Monitor",
-        "price_bdt": 7199,
+        "price_bdt": 7099,
         "url": "https://www.startech.com.bd/eurovision-ev-gt2200a-22-inch-monitor"
       },
       {
         "name": "PC Power PCGMX22F120B 21.45\" IPS FHD 120Hz Monitor",
-        "price_bdt": 7999,
+        "price_bdt": 7699,
         "url": "https://www.startech.com.bd/pc-power-pcgmx22f120b-monitor"
       },
       {
@@ -799,22 +799,22 @@
       },
       {
         "name": "GEESUU BAFANG M215LF2 21.5\" 100Hz FHD IPS Monitor",
-        "price_bdt": 7599,
+        "price_bdt": 7499,
         "url": "https://www.startech.com.bd/geesuu-bafang-21-5-inch-100hz-monitor"
       },
       {
         "name": "Dahua DHI-LM22-B201SW 21.5\" IPS 120Hz FHD Monitor White",
-        "price_bdt": 8999,
+        "price_bdt": 8399,
         "url": "https://www.startech.com.bd/dahua-dhi-lm22-b201sw-monitor-white"
       },
       {
         "name": "PC Power PCGMX22F120W 21.45\" IPS FHD 120Hz Monitor",
-        "price_bdt": 7999,
+        "price_bdt": 7899,
         "url": "https://www.startech.com.bd/pc-power-pcgmx22f120w-monitor"
       },
       {
         "name": "Dahua DHI-LM22-A220 21.45\" 144Hz FHD VA Monitor",
-        "price_bdt": 8450,
+        "price_bdt": 7999,
         "url": "https://www.startech.com.bd/dahua-dhi-lm22-a220-fhd-monitor"
       }
     ],
@@ -901,7 +901,7 @@
       },
       {
         "name": "T-WOLF T15 104 Keys USB Wired Keyboard",
-        "price_bdt": 670,
+        "price_bdt": 499,
         "url": "https://www.startech.com.bd/t-wolf-t15-wired-keyboard"
       },
       {
@@ -933,7 +933,7 @@
       },
       {
         "name": "Havit HV-MS753 Optical Mouse",
-        "price_bdt": 310,
+        "price_bdt": 280,
         "url": "https://www.startech.com.bd/havit-hv-ms753-mouse"
       },
       {
@@ -979,7 +979,7 @@
       {
         "name": "Logitech B100 Optical USB Mouse",
         "price_bdt": 430,
-        "url": "https://www.startech.com.bd/Logitech-B100-Optical-USB-Mouse-new"
+        "url": "https://www.startech.com.bd/logitech-b100-mouse"
       },
       {
         "name": "Logitech M90 USB Mouse",
@@ -988,7 +988,7 @@
       },
       {
         "name": "Havit MS72 Cool RGB LED USB Gaming Mouse Black",
-        "price_bdt": 430,
+        "price_bdt": 365,
         "url": "https://www.startech.com.bd/havit-ms72-cool-mouse"
       },
       {
