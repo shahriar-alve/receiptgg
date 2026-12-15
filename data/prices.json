@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T21:11:22.212545+00:00",
+  "updated_at": "2026-12-15T01:11:18.366216+00:00",
   "source": "startech.com.bd",
   "categories": {
     "processor": [
@@ -17,6 +17,11 @@
         "name": "AMD Ryzen 5 Pro 4650G Processor with Radeon Graphics",
         "price_bdt": 14999,
         "url": "https://www.startech.com.bd/amd-ryzen-5-pro-4650g-processor"
+      },
+      {
+        "name": "AMD Ryzen 7 5800X3D Processor",
+        "price_bdt": 49800,
+        "url": "https://www.startech.com.bd/amd-ryzen-7-5800x3d-processor"
       },
       {
         "name": "Intel Pentium Gold G6400 10th gen Coffee Lake Processor",
@@ -97,11 +102,6 @@
         "name": "AMD Ryzen 5 8500G Processor with Radeon Graphics",
         "price_bdt": 13400,
         "url": "https://www.startech.com.bd/amd-ryzen-5-8500g-processor"
-      },
-      {
-        "name": "Intel Core i3 12100T 12th Gen Alder Lake Processor",
-        "price_bdt": 13400,
-        "url": "https://www.startech.com.bd/intel-core-i3-12100t-12th-gen-processor"
       }
     ],
     "graphics-card": [
@@ -208,6 +208,11 @@
     ],
     "motherboard": [
       {
+        "name": "MSI B550M GAMING PLUS WIFI6E AMD AM4 mATX Motherboard",
+        "price_bdt": 16900,
+        "url": "https://www.startech.com.bd/msi-b550m-gaming-plus-wifi6e-motherboard"
+      },
+      {
         "name": "XENTHRA XN-H81M-VH 4th Gen mATX Motherboard",
         "price_bdt": 4200,
         "url": "https://www.startech.com.bd/xenthra-xn-h81m-vh-motherboard"
@@ -224,12 +229,12 @@
       },
       {
         "name": "MSI A520M-A Pro AMD AM4 Micro-ATX Motherboard",
-        "price_bdt": 7450,
+        "price_bdt": 7430,
         "url": "https://www.startech.com.bd/msi-a520m-a-pro-motherboard"
       },
       {
         "name": "Asus PRIME A520M-R AM4 micro ATX Motherboard",
-        "price_bdt": 8000,
+        "price_bdt": 8700,
         "url": "https://www.startech.com.bd/asus-prime-a520m-r-motherboard"
       },
       {
@@ -301,11 +306,6 @@
         "name": "MSI PRO H610M-G DDR5 mATX Motherboard",
         "price_bdt": 10700,
         "url": "https://www.startech.com.bd/msi-pro-h610m-g-ddr5-motherboard"
-      },
-      {
-        "name": "GIGABYTE H610M K DDR4 Micro ATX Motherboard",
-        "price_bdt": 10700,
-        "url": "https://www.startech.com.bd/gigabyte-h610m-k-ddr4-motherboard"
       }
     ],
     "ram": [
@@ -754,12 +754,12 @@
       },
       {
         "name": "Dahua DHI-LM22-A201YF 21.45\" IPS Full HD 100Hz Monitor",
-        "price_bdt": 7999,
+        "price_bdt": 7989,
         "url": "https://www.startech.com.bd/dahua-dhi-lm22-a201yf-100hz-monitor"
       },
       {
         "name": "Eurovision EV-GT2200 21.45\" 100Hz FHD Monitor",
-        "price_bdt": 7099,
+        "price_bdt": 7089,
         "url": "https://www.startech.com.bd/eurovision-ev-gt2200-22-inch-monitor"
       },
       {
@@ -779,17 +779,17 @@
       },
       {
         "name": "Hikvision DS-D5022F2-CBD 21.5\" 100Hz Full HD IPS Monitor",
-        "price_bdt": 8400,
+        "price_bdt": 8390,
         "url": "https://www.startech.com.bd/hikvision-ds-d5022f2-cbd-monitor"
       },
       {
         "name": "Eurovision EV-GT2200A 21.45\" 100Hz FHD Monitor",
-        "price_bdt": 7199,
+        "price_bdt": 7099,
         "url": "https://www.startech.com.bd/eurovision-ev-gt2200a-22-inch-monitor"
       },
       {
         "name": "PC Power PCGMX22F120B 21.45\" IPS FHD 120Hz Monitor",
-        "price_bdt": 7699,
+        "price_bdt": 7689,
         "url": "https://www.startech.com.bd/pc-power-pcgmx22f120b-monitor"
       },
       {
@@ -814,7 +814,7 @@
       },
       {
         "name": "Dahua DHI-LM22-A220 21.45\" 144Hz FHD VA Monitor",
-        "price_bdt": 7999,
+        "price_bdt": 7989,
         "url": "https://www.startech.com.bd/dahua-dhi-lm22-a220-fhd-monitor"
       }
     ],
@@ -826,7 +826,7 @@
       },
       {
         "name": "Havit KB271 USB Exquisite Keyboard with Bangla",
-        "price_bdt": 450,
+        "price_bdt": 480,
         "url": "https://www.startech.com.bd/havit-kb271-usb-exquisite-keyboard"
       },
       {
@@ -846,7 +846,7 @@
       },
       {
         "name": "Havit KB241 USB Wired Keyboard",
-        "price_bdt": 480,
+        "price_bdt": 500,
         "url": "https://www.startech.com.bd/havit-kb241-keyboard"
       },
       {
@@ -933,7 +933,7 @@
       },
       {
         "name": "Havit HV-MS753 Optical Mouse",
-        "price_bdt": 280,
+        "price_bdt": 300,
         "url": "https://www.startech.com.bd/havit-hv-ms753-mouse"
       },
       {
@@ -988,7 +988,7 @@
       },
       {
         "name": "Havit MS72 Cool RGB LED USB Gaming Mouse Black",
-        "price_bdt": 365,
+        "price_bdt": 400,
         "url": "https://www.startech.com.bd/havit-ms72-cool-mouse"
       },
       {
@@ -1008,7 +1008,7 @@
       },
       {
         "name": "Havit MS40 Mouse",
-        "price_bdt": 450,
+        "price_bdt": 51,
         "url": "https://www.startech.com.bd/havit-ms40-mouse"
       },
       {
@@ -1018,7 +1018,7 @@
       },
       {
         "name": "Havit HV-MS626GT Optical Wireless Mouse",
-        "price_bdt": 500,
+        "price_bdt": 450,
         "url": "https://www.startech.com.bd/havit-hv-ms626gt-wireless-mouse"
       }
     ]
