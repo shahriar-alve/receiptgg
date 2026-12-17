@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T16:56:47.826964+00:00",
+  "updated_at": "2026-12-17T12:43:37.321894+00:00",
   "source": "startech.com.bd",
   "categories": {
     "processor": [
@@ -208,11 +208,6 @@
     ],
     "motherboard": [
       {
-        "name": "MSI B550M GAMING PLUS WIFI6E AMD AM4 mATX Motherboard",
-        "price_bdt": 16250,
-        "url": "https://www.startech.com.bd/msi-b550m-gaming-plus-wifi6e-motherboard"
-      },
-      {
         "name": "XENTHRA XN-H81M-VH 4th Gen mATX Motherboard",
         "price_bdt": 4200,
         "url": "https://www.startech.com.bd/xenthra-xn-h81m-vh-motherboard"
@@ -306,6 +301,11 @@
         "name": "Colorful BATTLE-AX H610M-E WIFI V20 mATX Motherboard",
         "price_bdt": 10200,
         "url": "https://www.startech.com.bd/colorful-battle-ax-h610m-e-wifi-v20-motherboard"
+      },
+      {
+        "name": "MSI PRO H610M-S DDR4 m-ATX Motherboard",
+        "price_bdt": 9200,
+        "url": "https://www.startech.com.bd/msi-pro-h610m-s-motherboard"
       }
     ],
     "ram": [
@@ -366,7 +366,7 @@
       },
       {
         "name": "Netac Shadow III 8GB DDR4 3200MHz Desktop RAM",
-        "price_bdt": 7699,
+        "price_bdt": 7400,
         "url": "https://www.startech.com.bd/netac-shadow-iii-8gb-ddr4-3200mhz-ram"
       },
       {
@@ -381,7 +381,7 @@
       },
       {
         "name": "OCPC XT II DDR4 3200MHz 8GB Desktop RAM White",
-        "price_bdt": 8000,
+        "price_bdt": 7999,
         "url": "https://www.startech.com.bd/ocpc-xt-ii-ddr4-3200mhz-8gb-ram-white"
       },
       {
@@ -391,7 +391,7 @@
       },
       {
         "name": "Team T-CREATE EXPERT 8GB DDR4 3200MHz Desktop RAM",
-        "price_bdt": 8550,
+        "price_bdt": 8200,
         "url": "https://www.startech.com.bd/team-t-create-expert-8gb-ddr4-ram"
       },
       {
@@ -535,7 +535,7 @@
       },
       {
         "name": "1STPlayer PS-300FK Non Modular Power Supply",
-        "price_bdt": 1447,
+        "price_bdt": 1446,
         "url": "https://www.startech.com.bd/1stplayer-ps-300fk-power-supply"
       },
       {
@@ -585,7 +585,7 @@
       },
       {
         "name": "1STPLAYER DK 5.0 PS-500AX 500W 80 PLUS BRONZE Non-Modular ATX Power Supply",
-        "price_bdt": 3398,
+        "price_bdt": 3397,
         "url": "https://www.startech.com.bd/1stplayer-dk-5-0-ps-500ax-non-modular-power-supply"
       },
       {
@@ -759,7 +759,7 @@
       },
       {
         "name": "Eurovision EV-GT2200 21.45\" 100Hz FHD Monitor",
-        "price_bdt": 7289,
+        "price_bdt": 7279,
         "url": "https://www.startech.com.bd/eurovision-ev-gt2200-22-inch-monitor"
       },
       {
@@ -784,7 +784,7 @@
       },
       {
         "name": "Eurovision EV-GT2200A 21.45\" 100Hz FHD Monitor",
-        "price_bdt": 7299,
+        "price_bdt": 7289,
         "url": "https://www.startech.com.bd/eurovision-ev-gt2200a-22-inch-monitor"
       },
       {
