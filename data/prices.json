@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T11:45:25.444674+00:00",
+  "updated_at": "2026-12-20T11:53:03.481007+00:00",
   "source": "startech.com.bd",
   "categories": {
     "processor": [
@@ -244,7 +244,7 @@
       },
       {
         "name": "MSI A520M-A Pro AMD AM4 Micro-ATX Motherboard",
-        "price_bdt": 7400,
+        "price_bdt": 8399,
         "url": "https://www.startech.com.bd/msi-a520m-a-pro-motherboard"
       },
       {
@@ -370,11 +370,6 @@
         "url": "https://www.startech.com.bd/netac-shadow-iii-8gb-ddr4-3200mhz-ram"
       },
       {
-        "name": "Lexar THOR 8GB DDR4 3200Mhz UDIMM Desktop RAM",
-        "price_bdt": 7299,
-        "url": "https://www.startech.com.bd/lexar-thor-8gb-ddr4-3200mhz-ram"
-      },
-      {
         "name": "OCPC XT II DDR4 3200MHz 8GB Desktop RAM",
         "price_bdt": 7990,
         "url": "https://www.startech.com.bd/ocpc-xt-ii-ddr4-3200mhz-8gb-ram"
@@ -408,6 +403,11 @@
         "name": "OCPC X3 RGB DDR4 3200MHz 8GB Desktop RAM White",
         "price_bdt": 8700,
         "url": "https://www.startech.com.bd/ocpc-x3-rgb-ddr4-3200mhz-8gb-ram-white"
+      },
+      {
+        "name": "Team Delta RGB 8GB 3200MHz DDR4 CL16 Desktop RAM",
+        "price_bdt": 8750,
+        "url": "https://www.startech.com.bd/team-delta-rgb-8gb-3200mhz-ddr4-desktop-ram"
       }
     ],
     "ssd": [
@@ -549,11 +549,6 @@
         "url": "https://www.startech.com.bd/1stplayer-ps-400fk-power-supply"
       },
       {
-        "name": "Ocypus BETA P400 400W Non Modular ATX Power Supply",
-        "price_bdt": 2398,
-        "url": "https://www.startech.com.bd/ocypus-beta-p400-400w-power-supply"
-      },
-      {
         "name": "Antec META V350 350W Power Supply",
         "price_bdt": 2530,
         "url": "https://www.startech.com.bd/antec-meta-v350-power-supply"
@@ -590,7 +585,7 @@
       },
       {
         "name": "DeepCool PF500X 500W 80 Plus Bronze Non-Modular ATX Power Supply",
-        "price_bdt": 3950,
+        "price_bdt": 4500,
         "url": "https://www.startech.com.bd/deepcool-pf500x-500w-power-supply"
       },
       {
@@ -612,6 +607,11 @@
         "name": "Cougar STC550 550W 80+ White Non-Modular Power Supply",
         "price_bdt": 5000,
         "url": "https://www.startech.com.bd/cougar-stc550-550w-power-supply"
+      },
+      {
+        "name": "Acer AC-550 550W 80 Plus Bronze Full Modular Power Supply",
+        "price_bdt": 4800,
+        "url": "https://www.startech.com.bd/acer-ac-550-550w-80-plus-bronze-power-supply"
       }
     ],
     "casing": [
@@ -789,13 +789,8 @@
       },
       {
         "name": "PC Power PCGMX22F120B 21.45\" IPS FHD 120Hz Monitor",
-        "price_bdt": 7689,
+        "price_bdt": 8300,
         "url": "https://www.startech.com.bd/pc-power-pcgmx22f120b-monitor"
-      },
-      {
-        "name": "Dahua DHI-LM22-B201S 21.5\" IPS 120Hz FHD Monitor",
-        "price_bdt": 8900,
-        "url": "https://www.startech.com.bd/dahua-dhi-lm22-b201s-120hz-monitor"
       },
       {
         "name": "GEESUU BAFANG M215LF2 21.5\" 100Hz FHD IPS Monitor",
@@ -809,13 +804,18 @@
       },
       {
         "name": "PC Power PCGMX22F120W 21.45\" IPS FHD 120Hz Monitor",
-        "price_bdt": 7899,
+        "price_bdt": 8500,
         "url": "https://www.startech.com.bd/pc-power-pcgmx22f120w-monitor"
       },
       {
         "name": "PC Power PCGMX22F144B 21.45\" 144Hz FHD IPS Monitor",
         "price_bdt": 9000,
         "url": "https://www.startech.com.bd/pc-power-pcgmx22f144b-monitor"
+      },
+      {
+        "name": "Dahua DHI-LM22-A220 21.45\" 144Hz FHD VA Monitor",
+        "price_bdt": 8499,
+        "url": "https://www.startech.com.bd/dahua-dhi-lm22-a220-fhd-monitor"
       }
     ],
     "keyboard": [
