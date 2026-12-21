@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T11:53:03.481007+00:00",
+  "updated_at": "2026-12-21T14:45:15.959440+00:00",
   "source": "startech.com.bd",
   "categories": {
     "processor": [
@@ -228,6 +228,11 @@
         "url": "https://www.startech.com.bd/msi-b650m-gaming-plus-wifi-motherboard"
       },
       {
+        "name": "ASRock B760M PG Lightning WiFi LGA1700 DDR5 mATX Motherboard",
+        "price_bdt": 21000,
+        "url": "https://www.startech.com.bd/asrock-b760m-pg-lightning-wifi-motherboard"
+      },
+      {
         "name": "XENTHRA XN-B450M-PRO AMD AM4 mATX Motherboard",
         "price_bdt": 6500,
         "url": "https://www.startech.com.bd/xenthra-xn-b450m-pro-motherboard"
@@ -301,11 +306,6 @@
         "name": "Colorful BATTLE-AX H610M-E WIFI V20 mATX Motherboard",
         "price_bdt": 10200,
         "url": "https://www.startech.com.bd/colorful-battle-ax-h610m-e-wifi-v20-motherboard"
-      },
-      {
-        "name": "MSI PRO H610M-S DDR4 m-ATX Motherboard",
-        "price_bdt": 9200,
-        "url": "https://www.startech.com.bd/msi-pro-h610m-s-motherboard"
       }
     ],
     "ram": [
@@ -487,11 +487,6 @@
         "url": "https://www.startech.com.bd/netac-nv3000-250gb-ssd"
       },
       {
-        "name": "Biostar M760 256GB Gen3 M.2 NVMe SSD",
-        "price_bdt": 5999,
-        "url": "https://www.startech.com.bd/biostar-m760-256gb-ssd"
-      },
-      {
         "name": "OCPC XTL-200 256GB SATA III SSD",
         "price_bdt": 5200,
         "url": "https://www.startech.com.bd/ocpc-xtl-200-256gb-ssd"
@@ -510,6 +505,11 @@
         "name": "Lexar NS100 256GB 2.5 inch Gray SATA III SSD",
         "price_bdt": 6400,
         "url": "https://www.startech.com.bd/lexar-ns100-256gb-ssd"
+      },
+      {
+        "name": "TwinMOS H2 Ultra 256GB SATA III SSD",
+        "price_bdt": 6400,
+        "url": "https://www.startech.com.bd/twinmos-h2-ultra-256gb-ssd"
       }
     ],
     "power-supply": [
@@ -535,7 +535,7 @@
       },
       {
         "name": "1STPlayer PS-300FK Non Modular Power Supply",
-        "price_bdt": 1446,
+        "price_bdt": 2200,
         "url": "https://www.startech.com.bd/1stplayer-ps-300fk-power-supply"
       },
       {
@@ -545,7 +545,7 @@
       },
       {
         "name": "1STPlayer PS-400FK Non Modular Power Supply",
-        "price_bdt": 2280,
+        "price_bdt": 2700,
         "url": "https://www.startech.com.bd/1stplayer-ps-400fk-power-supply"
       },
       {
@@ -560,7 +560,7 @@
       },
       {
         "name": "1STPLAYER FK 5.0 PS-500FK 500W Non-Modular ATX Power Supply",
-        "price_bdt": 2498,
+        "price_bdt": 3250,
         "url": "https://www.startech.com.bd/1stplayer-fk-5-0-500w-power-supply"
       },
       {
@@ -580,7 +580,7 @@
       },
       {
         "name": "1STPLAYER DK 5.0 PS-500AX 500W 80 PLUS BRONZE Non-Modular ATX Power Supply",
-        "price_bdt": 3397,
+        "price_bdt": 4350,
         "url": "https://www.startech.com.bd/1stplayer-dk-5-0-ps-500ax-non-modular-power-supply"
       },
       {
@@ -820,6 +820,26 @@
     ],
     "keyboard": [
       {
+        "name": "EWEADN DK63 63% Mechanical Keyboard",
+        "price_bdt": 1500,
+        "url": "https://www.startech.com.bd/eweadn-dk63-mechanical-keyboard"
+      },
+      {
+        "name": "EWEADN DK97 RGB Wired Mechanical Keyboard",
+        "price_bdt": 2000,
+        "url": "https://www.startech.com.bd/eweadn-dk97-wired-mechanical-keyboard"
+      },
+      {
+        "name": "EWEADN DK63 V2 63% Magnetic Wired Mechanical Keyboard",
+        "price_bdt": 4000,
+        "url": "https://www.startech.com.bd/eweadn-dk63-v2-wired-mechanical-keyboard"
+      },
+      {
+        "name": "EWEADN X75 V2 Tri-Mode Wireless Mechanical Keyboard",
+        "price_bdt": 4999,
+        "url": "https://www.startech.com.bd/eweadn-x75-v2-tri-mode-mechanical-keyboard"
+      },
+      {
         "name": "Fantech GO K211 Bangla Keyboard",
         "price_bdt": 400,
         "url": "https://www.startech.com.bd/fantech-go-k211-bangla-keyboard"
@@ -828,11 +848,6 @@
         "name": "Havit KB271 USB Exquisite Keyboard with Bangla",
         "price_bdt": 480,
         "url": "https://www.startech.com.bd/havit-kb271-usb-exquisite-keyboard"
-      },
-      {
-        "name": "Havit KB376 USB Multimedia Keyboard",
-        "price_bdt": 500,
-        "url": "https://www.startech.com.bd/havit-kb376-usb-multimedia-keyboard"
       },
       {
         "name": "Havit KB241 USB Wired Keyboard",
@@ -903,24 +918,24 @@
         "name": "T-WOLF T15 104 Keys USB Wired Keyboard",
         "price_bdt": 499,
         "url": "https://www.startech.com.bd/t-wolf-t15-wired-keyboard"
-      },
-      {
-        "name": "Redragon BK-7543 Keyboard with Bangla",
-        "price_bdt": 599,
-        "url": "https://www.startech.com.bd/redragon-bk-7543-keyboard-with-bangla"
-      },
-      {
-        "name": "Rapoo NK2600 Spill- Resistant Wired Keyboard with Bangla",
-        "price_bdt": 700,
-        "url": "https://www.startech.com.bd/rapoo-nk2600-wired-keyboard"
-      },
-      {
-        "name": "Havit KB257 USB Wired Keyboard",
-        "price_bdt": 49,
-        "url": "https://www.startech.com.bd/havit-kb257-wired-keyboard"
       }
     ],
     "mouse": [
+      {
+        "name": "EWEADN S7 PLUS Tri-Mode Gaming Mouse with Charing Dock",
+        "price_bdt": 2600,
+        "url": "https://www.startech.com.bd/eweadn-s7-plus-tri-mode-gaming-mouse"
+      },
+      {
+        "name": "EWEADN S9 V2 Master Tri-Mode Gaming Mouse",
+        "price_bdt": 7500,
+        "url": "https://www.startech.com.bd/eweadn-s9-v2-master-gaming-mouse"
+      },
+      {
+        "name": "EWEADN Z7 Master Dual-Mode Gaming Mouse",
+        "price_bdt": 8499,
+        "url": "https://www.startech.com.bd/eweadn-z7-master-gaming-mouse"
+      },
       {
         "name": "Havit HV-MS753 Optical Mouse",
         "price_bdt": 300,
@@ -935,11 +950,6 @@
         "name": "T-WOLF V13 Wired Mouse",
         "price_bdt": 300,
         "url": "https://www.startech.com.bd/t-wolf-v13-wired-mouse"
-      },
-      {
-        "name": "Havit HV-MS66GT Wireless Optical Mouse",
-        "price_bdt": 340,
-        "url": "https://www.startech.com.bd/havit-hv-ms66gt-wireless-mouse"
       },
       {
         "name": "Havit MS70 Wired Optical Mouse",
@@ -1010,16 +1020,6 @@
         "name": "Havit HV-MS626GT Optical Wireless Mouse",
         "price_bdt": 450,
         "url": "https://www.startech.com.bd/havit-hv-ms626gt-wireless-mouse"
-      },
-      {
-        "name": "HAVIT HV-MS989GT Wireless Mouse",
-        "price_bdt": 450,
-        "url": "https://www.startech.com.bd/havit-hv-ms989gt-wireless-mouse"
-      },
-      {
-        "name": "T-WOLF G580 Wired Mouse With Grip Tape",
-        "price_bdt": 450,
-        "url": "https://www.startech.com.bd/t-wolf-g580-wired-mouse"
       }
     ]
   }
