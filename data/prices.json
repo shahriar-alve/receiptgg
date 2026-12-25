@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T13:35:35.566919+00:00",
+  "updated_at": "2026-12-25T13:26:18.742675+00:00",
   "source": "startech.com.bd",
   "categories": {
     "processor": [
@@ -284,7 +284,7 @@
       },
       {
         "name": "GIGABYTE H610M K DDR4 Micro ATX Motherboard",
-        "price_bdt": 9899,
+        "price_bdt": 9896,
         "url": "https://www.startech.com.bd/gigabyte-h610m-k-ddr4-motherboard"
       },
       {
@@ -452,11 +452,6 @@
         "url": "https://www.startech.com.bd/ocpc-mfl-300-128gb-ssd"
       },
       {
-        "name": "COLORFUL SL500 256GB 2.5'' SATA III SSD",
-        "price_bdt": 4500,
-        "url": "https://www.startech.com.bd/colorful-sl500-256gb-ssd"
-      },
-      {
         "name": "Netac SA500 240GB 2.5-inch SATAIII SSD",
         "price_bdt": 4500,
         "url": "https://www.startech.com.bd/netac-sa500-240-gb-ssd"
@@ -510,6 +505,11 @@
         "name": "Colorful CN600 PRO 256GB M.2 NVMe SSD",
         "price_bdt": 5999,
         "url": "https://www.startech.com.bd/colorful-cn600-pro-256gb-nvme-ssd"
+      },
+      {
+        "name": "Memory Ghost ON900 256GB PCIe Gen3 M.2 NVMe SSD",
+        "price_bdt": 6100,
+        "url": "https://www.startech.com.bd/memory-ghost-on900-256gb-ssd"
       }
     ],
     "power-supply": [
