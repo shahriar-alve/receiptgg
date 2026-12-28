@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T12:55:49.756628+00:00",
+  "updated_at": "2026-12-28T16:01:22.650116+00:00",
   "source": "startech.com.bd",
   "categories": {
     "processor": [
@@ -213,6 +213,11 @@
         "url": "https://www.startech.com.bd/xenthra-xn-h81m-vh-motherboard"
       },
       {
+        "name": "GIGABYTE B650M GAMING WIFI mATX AM5 Motherboard",
+        "price_bdt": 16900,
+        "url": "https://www.startech.com.bd/gigabyte-b650m-gaming-wifi-motherboard"
+      },
+      {
         "name": "MSI A520M-A Pro AMD AM4 Micro-ATX Motherboard",
         "price_bdt": 8399,
         "url": "https://www.startech.com.bd/msi-a520m-a-pro-motherboard"
@@ -301,11 +306,6 @@
         "name": "MSI PRO H610M-E mATX Motherboard",
         "price_bdt": 9900,
         "url": "https://www.startech.com.bd/msi-pro-h610m-e-motherboard"
-      },
-      {
-        "name": "ASUS PRIME H610M-R D4 DDR4 LGA1700 mATX Motherboard",
-        "price_bdt": 10800,
-        "url": "https://www.startech.com.bd/asus-prime-h610m-r-d4-motherboard"
       }
     ],
     "ram": [
@@ -401,7 +401,7 @@
       },
       {
         "name": "Corsair Vengeance LPX 8GB 3200MHz DDR4 Desktop RAM",
-        "price_bdt": 7800,
+        "price_bdt": 7999,
         "url": "https://www.startech.com.bd/corsair-vengeance-lpx-8gb-3200mhz"
       },
       {
@@ -594,11 +594,6 @@
         "url": "https://www.startech.com.bd/ocpc-energia-bz550-power-supply"
       },
       {
-        "name": "Ocypus DELTA P650S 650W 80+ BRONZE ATX Power Supply",
-        "price_bdt": 4999,
-        "url": "https://www.startech.com.bd/ocypus-delta-p650s-650w-power-supply"
-      },
-      {
         "name": "Cougar STC550 550W 80+ White Non-Modular Power Supply",
         "price_bdt": 5000,
         "url": "https://www.startech.com.bd/cougar-stc550-550w-power-supply"
@@ -612,6 +607,11 @@
         "name": "DeepCool PF600X 600W 80 Plus Bronze Non-Modular Power Supply",
         "price_bdt": 5100,
         "url": "https://www.startech.com.bd/deepcool-pf600x-600w-power-supply"
+      },
+      {
+        "name": "OCPC ENERGIA BZ650 650W 80+ Bronze ATX Power Supply",
+        "price_bdt": 5400,
+        "url": "https://www.startech.com.bd/ocpc-energia-bz650-power-supply"
       }
     ],
     "casing": [
@@ -774,7 +774,7 @@
       },
       {
         "name": "Lenovo D19-10 18.5 Inch HD HDMI VGA Monitor",
-        "price_bdt": 8600,
+        "price_bdt": 7900,
         "url": "https://www.startech.com.bd/lenovo-d19-10-wled-monitor"
       },
       {
