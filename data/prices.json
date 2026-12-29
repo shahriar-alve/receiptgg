@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T16:01:22.650116+00:00",
+  "updated_at": "2026-12-29T14:48:51.040284+00:00",
   "source": "startech.com.bd",
   "categories": {
     "processor": [
@@ -401,7 +401,7 @@
       },
       {
         "name": "Corsair Vengeance LPX 8GB 3200MHz DDR4 Desktop RAM",
-        "price_bdt": 7999,
+        "price_bdt": 8700,
         "url": "https://www.startech.com.bd/corsair-vengeance-lpx-8gb-3200mhz"
       },
       {
@@ -937,11 +937,6 @@
         "url": "https://www.startech.com.bd/havit-hv-ms1003-rgb-gaming-mouse"
       },
       {
-        "name": "Havit HV-MS1027 USB Gaming Mouse",
-        "price_bdt": 500,
-        "url": "https://www.startech.com.bd/havit-hv-ms1027-gaming-mouse"
-      },
-      {
         "name": "Inphic W1s Wired Office Mouse",
         "price_bdt": 500,
         "url": "https://www.startech.com.bd/inphic-w1s-mouse"
@@ -1020,6 +1015,11 @@
         "name": "T-WOLF G540 Ultralight Wired Gaming Mouse",
         "price_bdt": 825,
         "url": "https://www.startech.com.bd/t-wolf-g540-ultralight-gaming-mouse"
+      },
+      {
+        "name": "Havit Gamenote HV-MS1001S RGB Backlit Programmable Gaming Mouse",
+        "price_bdt": 850,
+        "url": "https://www.startech.com.bd/havit-gamenote-hv-ms1001s-rgb-gaming-mouse"
       }
     ]
   }
