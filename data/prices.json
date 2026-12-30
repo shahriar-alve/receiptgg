@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T14:48:51.040284+00:00",
+  "updated_at": "2026-12-30T13:56:22.927831+00:00",
   "source": "startech.com.bd",
   "categories": {
     "processor": [
@@ -214,7 +214,7 @@
       },
       {
         "name": "GIGABYTE B650M GAMING WIFI mATX AM5 Motherboard",
-        "price_bdt": 16900,
+        "price_bdt": 18500,
         "url": "https://www.startech.com.bd/gigabyte-b650m-gaming-wifi-motherboard"
       },
       {
@@ -229,7 +229,7 @@
       },
       {
         "name": "GIGABYTE B450M K AMD AM4 Micro ATX Motherboard",
-        "price_bdt": 7800,
+        "price_bdt": 9000,
         "url": "https://www.startech.com.bd/gigabyte-b450m-k-motherboard"
       },
       {
@@ -254,7 +254,7 @@
       },
       {
         "name": "Asus Prime A520M-K AM4 Micro-ATX AMD Motherboard",
-        "price_bdt": 9250,
+        "price_bdt": 8700,
         "url": "https://www.startech.com.bd/asus-prime-a520m-k-amd-motherboard"
       },
       {
@@ -559,11 +559,6 @@
         "url": "https://www.startech.com.bd/1stplayer-fk-5-0-500w-power-supply"
       },
       {
-        "name": "Ocypus BETA P600 600W Non Modular ATX Power Supply",
-        "price_bdt": 3198,
-        "url": "https://www.startech.com.bd/ocypus-beta-p600-600w-power-supply"
-      },
-      {
         "name": "Solitine STN-RP450BZ 450W 80 Plus Bronze Power Supply",
         "price_bdt": 4140,
         "url": "https://www.startech.com.bd/solitine-stn-rp450bz-450w-power-supply"
@@ -612,6 +607,11 @@
         "name": "OCPC ENERGIA BZ650 650W 80+ Bronze ATX Power Supply",
         "price_bdt": 5400,
         "url": "https://www.startech.com.bd/ocpc-energia-bz650-power-supply"
+      },
+      {
+        "name": "Gigabyte P550SS 550W 80 Plus Silver ATX Power Supply",
+        "price_bdt": 5300,
+        "url": "https://www.startech.com.bd/gigabyte-p550ss-550w-80-plus-silver-power-supply"
       }
     ],
     "casing": [
@@ -629,11 +629,6 @@
         "name": "T-Wolf SHADOWCORE OFFICE mATX Mid Tower Casing With 200W PSU",
         "price_bdt": 2499,
         "url": "https://www.startech.com.bd/t-wolf-shadowcore-office-casing"
-      },
-      {
-        "name": "Golden Field 2506B Micro-ATX Casing",
-        "price_bdt": 2400,
-        "url": "https://www.startech.com.bd/golden-field-2506b-micro-atx-casing"
       },
       {
         "name": "MaxGreen H6 M-ATX Case with 200W Standard PSU",
@@ -714,6 +709,11 @@
         "name": "Golden Field GF 116 Mid-Tower ATX Casing with PSU",
         "price_bdt": 2900,
         "url": "https://www.startech.com.bd/golden-field-gf-116-atx-casing-with-psu"
+      },
+      {
+        "name": "MaxGreen S275-33 Mid-Tower M-ATX Casing",
+        "price_bdt": 2700,
+        "url": "https://www.startech.com.bd/maxgreen-s275-33-mid-tower-casing"
       }
     ],
     "monitor": [
