@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T14:11:21.747722+00:00",
+  "updated_at": "2027-01-01T14:46:12.642795+00:00",
   "source": "startech.com.bd",
   "categories": {
     "processor": [
@@ -20,12 +20,12 @@
       },
       {
         "name": "AMD Ryzen 5 2400G Desktop Processor with Radeon RX Vega 11 Graphics",
-        "price_bdt": 5799,
+        "price_bdt": 5750,
         "url": "https://www.startech.com.bd/amd-ryzen-5-2400g-processor"
       },
       {
         "name": "AMD Ryzen 5 Pro 2400GE Desktop Processor with Radeon RX Vega 11 Graphics",
-        "price_bdt": 5699,
+        "price_bdt": 5650,
         "url": "https://www.startech.com.bd/amd-ryzen-5-pro-2400ge-processor"
       },
       {
@@ -219,7 +219,7 @@
       },
       {
         "name": "MSI A520M-A Pro AMD AM4 Micro-ATX Motherboard",
-        "price_bdt": 8399,
+        "price_bdt": 8300,
         "url": "https://www.startech.com.bd/msi-a520m-a-pro-motherboard"
       },
       {
@@ -289,7 +289,7 @@
       },
       {
         "name": "MSI H410M A Pro Intel 10th Gen Micro-ATX Motherboard",
-        "price_bdt": 9850,
+        "price_bdt": 9800,
         "url": "https://www.startech.com.bd/msi-h410m-a-pro-motherboard"
       },
       {
@@ -336,12 +336,12 @@
       },
       {
         "name": "Addlink Spider S4 8GB DDR4 3200MHz Desktop RAM",
-        "price_bdt": 6999,
+        "price_bdt": 7200,
         "url": "https://www.startech.com.bd/addlink-spider-s4-8gb-3200mhz-ram"
       },
       {
         "name": "Huadisk 8GB DDR4 3200MHz Desktop RAM",
-        "price_bdt": 7000,
+        "price_bdt": 6899,
         "url": "https://www.startech.com.bd/huadisk-8gb-ddr4-3200mhz-ram"
       },
       {
@@ -453,7 +453,7 @@
       },
       {
         "name": "Colorful CN600 PRO 512GB M.2 NVMe SSD",
-        "price_bdt": 9999,
+        "price_bdt": 9899,
         "url": "https://www.startech.com.bd/colorful-cn600-pro-512gb-nvme-ssd"
       },
       {
@@ -535,7 +535,7 @@
       },
       {
         "name": "1STPlayer PS-300FK Non Modular Power Supply",
-        "price_bdt": 2200,
+        "price_bdt": 2150,
         "url": "https://www.startech.com.bd/1stplayer-ps-300fk-power-supply"
       },
       {
@@ -555,7 +555,7 @@
       },
       {
         "name": "1STPLAYER FK 5.0 PS-500FK 500W Non-Modular ATX Power Supply",
-        "price_bdt": 3299,
+        "price_bdt": 3250,
         "url": "https://www.startech.com.bd/1stplayer-fk-5-0-500w-power-supply"
       },
       {
@@ -682,12 +682,12 @@
       },
       {
         "name": "T-Wolf Ice Cooler X5 ARGB  M-ATX Mid Tower Gaming Casing",
-        "price_bdt": 2950,
+        "price_bdt": 2800,
         "url": "https://www.startech.com.bd/t-wolf-ice-cooler-x5-argb-gaming-casing"
       },
       {
         "name": "T-Wolf NEOPULSE X3 RGB Mid Tower mATX Gaming Casing",
-        "price_bdt": 3150,
+        "price_bdt": 3000,
         "url": "https://www.startech.com.bd/t-wolf-neopulse-x3-casing"
       },
       {
@@ -749,7 +749,7 @@
       },
       {
         "name": "Alimoto 22C 21.5\" 100Hz FHD IPS Monitor",
-        "price_bdt": 7550,
+        "price_bdt": 7999,
         "url": "https://www.startech.com.bd/alimoto-22c-fhd-monitor"
       },
       {
@@ -774,12 +774,12 @@
       },
       {
         "name": "Lenovo D19-10 18.5 Inch HD HDMI VGA Monitor",
-        "price_bdt": 7900,
+        "price_bdt": 7700,
         "url": "https://www.startech.com.bd/lenovo-d19-10-wled-monitor"
       },
       {
         "name": "Hikvision DS-D5022F2-CBD 21.5\" 100Hz Full HD IPS Monitor",
-        "price_bdt": 8600,
+        "price_bdt": 8400,
         "url": "https://www.startech.com.bd/hikvision-ds-d5022f2-cbd-monitor"
       },
       {
@@ -789,7 +789,7 @@
       },
       {
         "name": "PC Power PCGMX22F120B 21.45\" IPS FHD 120Hz Monitor",
-        "price_bdt": 8300,
+        "price_bdt": 8000,
         "url": "https://www.startech.com.bd/pc-power-pcgmx22f120b-monitor"
       },
       {
@@ -809,12 +809,12 @@
       },
       {
         "name": "PC Power PCGMX22F120W 21.45\" IPS FHD 120Hz Monitor",
-        "price_bdt": 8500,
+        "price_bdt": 8300,
         "url": "https://www.startech.com.bd/pc-power-pcgmx22f120w-monitor"
       },
       {
         "name": "PC Power PCGMX22F144B 21.45\" 144Hz FHD IPS Monitor",
-        "price_bdt": 9000,
+        "price_bdt": 8600,
         "url": "https://www.startech.com.bd/pc-power-pcgmx22f144b-monitor"
       }
     ],
@@ -826,7 +826,7 @@
       },
       {
         "name": "Havit KB866L Multi-function Backlit Membrane Gaming Keyboard",
-        "price_bdt": 1000,
+        "price_bdt": 949,
         "url": "https://www.startech.com.bd/havit-kb866l-gaming-keyboard"
       },
       {
@@ -836,7 +836,7 @@
       },
       {
         "name": "Havit KB488L Multi-Function Backlit Gaming Keyboard",
-        "price_bdt": 1100,
+        "price_bdt": 989,
         "url": "https://www.startech.com.bd/havit-kb488l-multi-function-backlit-keyboard"
       },
       {
@@ -846,22 +846,17 @@
       },
       {
         "name": "Xtrike Me KB-309 Wired Backlit Gaming Keyboard",
-        "price_bdt": 899,
+        "price_bdt": 1200,
         "url": "https://www.startech.com.bd/xtrike-me-kb-309-gaming-keyboard"
       },
       {
-        "name": "Havit KB487L Multi-Function USB Backlit Gaming Keyboard",
-        "price_bdt": 1199,
-        "url": "https://www.startech.com.bd/havit-kb487l-multi-function-backlit-gaming-keyboard"
-      },
-      {
         "name": "Havit KB838L Multi-function RGB Backlit Gaming Keyboard",
-        "price_bdt": 1250,
+        "price_bdt": 1149,
         "url": "https://www.startech.com.bd/havit-kb838l-gaming-keyboard"
       },
       {
         "name": "Havit KB876L USB Multi-Function Backlit Gaming Keyboard",
-        "price_bdt": 1200,
+        "price_bdt": 1149,
         "url": "https://www.startech.com.bd/havit-kb876l-multi-function-backlit-gaming-keyboard"
       },
       {
@@ -871,12 +866,12 @@
       },
       {
         "name": "Rapoo V50S-98 Wired Gaming Keyboard",
-        "price_bdt": 1450,
+        "price_bdt": 1299,
         "url": "https://www.startech.com.bd/rapoo-v50s-98-gaming-keyboard"
       },
       {
         "name": "Xtrike Me KB-418 Wired Backlit Gaming Keyboard",
-        "price_bdt": 1199,
+        "price_bdt": 1500,
         "url": "https://www.startech.com.bd/xtrike-me-kb-418-gaming-keyboard"
       },
       {
@@ -886,28 +881,28 @@
       },
       {
         "name": "AULA F2023 Wired Keyboard & Mouse Gaming Combo",
-        "price_bdt": 1299,
+        "price_bdt": 1499,
         "url": "https://www.startech.com.bd/aula-f2023-keyboard-mouse-gaming-combo"
       },
       {
         "name": "Fantech ATOM61 MK211 Mechanical Gaming Keyboard",
-        "price_bdt": 1550,
+        "price_bdt": 1449,
         "url": "https://www.startech.com.bd/fantech-atom61-mk211-mechanical-keyboard"
       },
       {
         "name": "Xtrike Me KB-512 A Wired Gaming Keyboard",
-        "price_bdt": 1250,
+        "price_bdt": 1800,
         "url": "https://www.startech.com.bd/xtrike-me-kb-512-a-keyboard"
+      },
+      {
+        "name": "Xtrike Me GK-916 Wired Mechanical Gaming Keyboard",
+        "price_bdt": 1850,
+        "url": "https://www.startech.com.bd/xtrike-me-gk-916-keyboard"
       },
       {
         "name": "Fantech GO K211 Bangla Keyboard",
         "price_bdt": 400,
         "url": "https://www.startech.com.bd/fantech-go-k211-bangla-keyboard"
-      },
-      {
-        "name": "Xtrike Me GK-916 Wired Mechanical Gaming Keyboard",
-        "price_bdt": 1450,
-        "url": "https://www.startech.com.bd/xtrike-me-gk-916-keyboard"
       },
       {
         "name": "AJAZZ NK68 V2 Wired RGB Hot Swappable Mechanical Keyboard",
@@ -918,6 +913,11 @@
         "name": "EWEADN DK97 RGB Wired Mechanical Keyboard",
         "price_bdt": 2000,
         "url": "https://www.startech.com.bd/eweadn-dk97-wired-mechanical-keyboard"
+      },
+      {
+        "name": "Havit HV-KB501CM 4 in 1 Gaming Combo",
+        "price_bdt": 1950,
+        "url": "https://www.startech.com.bd/havit-hv-kb501cm-gaming-combo"
       }
     ],
     "mouse": [
@@ -928,7 +928,7 @@
       },
       {
         "name": "Xtrike Me GM-110 Wired RGB Gaming Mouse",
-        "price_bdt": 350,
+        "price_bdt": 450,
         "url": "https://www.startech.com.bd/xtrike-me-gm-110-gaming-mouse"
       },
       {
@@ -953,7 +953,7 @@
       },
       {
         "name": "Xtrike Me GM-227 Wired Gaming Mouse",
-        "price_bdt": 499,
+        "price_bdt": 650,
         "url": "https://www.startech.com.bd/xtrike-me-gm-227-gaming-mouse"
       },
       {
@@ -973,32 +973,32 @@
       },
       {
         "name": "Havit MS1029 RGB Wired Gaming Mouse",
-        "price_bdt": 650,
+        "price_bdt": 620,
         "url": "https://www.startech.com.bd/havit-ms1029-rgb-wired-gaming-mouse"
       },
       {
         "name": "Fantech G13 Rhasta II Pro Gaming Mouse Black",
-        "price_bdt": 700,
+        "price_bdt": 490,
         "url": "https://www.startech.com.bd/fantech-g13-rhasta-ii-pro-gaming-mouse"
       },
       {
         "name": "Xtrike Me GM-217 RGB Gaming Mouse",
-        "price_bdt": 550,
+        "price_bdt": 700,
         "url": "https://www.startech.com.bd/xtrike-me-gm-217-gaming-mouse"
       },
       {
         "name": "Gamdias AURA GS3 Gaming Mouse",
-        "price_bdt": 599,
+        "price_bdt": 750,
         "url": "https://www.startech.com.bd/gamdias-aura-gs3-mouse"
       },
       {
         "name": "AULA S35 Wired Gaming Mouse",
-        "price_bdt": 650,
+        "price_bdt": 649,
         "url": "https://www.startech.com.bd/aula-s35-gaming-mouse"
       },
       {
         "name": "Fantech Raigor III WG12 Gaming Mouse",
-        "price_bdt": 800,
+        "price_bdt": 730,
         "url": "https://www.startech.com.bd/fantech-raigor-iii-wg12-gaming-mouse"
       },
       {
