@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T14:46:12.642795+00:00",
+  "updated_at": "2027-01-02T13:21:26.074047+00:00",
   "source": "startech.com.bd",
   "categories": {
     "processor": [
@@ -219,7 +219,7 @@
       },
       {
         "name": "MSI A520M-A Pro AMD AM4 Micro-ATX Motherboard",
-        "price_bdt": 8300,
+        "price_bdt": 8299,
         "url": "https://www.startech.com.bd/msi-a520m-a-pro-motherboard"
       },
       {
@@ -681,11 +681,6 @@
         "url": "https://www.startech.com.bd/pc-power-puls-fire-x2-casing"
       },
       {
-        "name": "T-Wolf Ice Cooler X5 ARGB  M-ATX Mid Tower Gaming Casing",
-        "price_bdt": 2800,
-        "url": "https://www.startech.com.bd/t-wolf-ice-cooler-x5-argb-gaming-casing"
-      },
-      {
         "name": "T-Wolf NEOPULSE X3 RGB Mid Tower mATX Gaming Casing",
         "price_bdt": 3000,
         "url": "https://www.startech.com.bd/t-wolf-neopulse-x3-casing"
@@ -714,6 +709,11 @@
         "name": "MaxGreen S275-33 Mid-Tower M-ATX Casing",
         "price_bdt": 2700,
         "url": "https://www.startech.com.bd/maxgreen-s275-33-mid-tower-casing"
+      },
+      {
+        "name": "Golden Field XH9i Mid Tower ATX Casing",
+        "price_bdt": 3000,
+        "url": "https://www.startech.com.bd/golden-field-xh9i-atx-casing"
       }
     ],
     "monitor": [
@@ -793,11 +793,6 @@
         "url": "https://www.startech.com.bd/pc-power-pcgmx22f120b-monitor"
       },
       {
-        "name": "Dahua DHI-LM22-B201S 21.5\" IPS 120Hz FHD Monitor",
-        "price_bdt": 8900,
-        "url": "https://www.startech.com.bd/dahua-dhi-lm22-b201s-120hz-monitor"
-      },
-      {
         "name": "GEESUU BAFANG M215LF2 21.5\" 100Hz FHD IPS Monitor",
         "price_bdt": 7499,
         "url": "https://www.startech.com.bd/geesuu-bafang-21-5-inch-100hz-monitor"
@@ -816,6 +811,11 @@
         "name": "PC Power PCGMX22F144B 21.45\" 144Hz FHD IPS Monitor",
         "price_bdt": 8600,
         "url": "https://www.startech.com.bd/pc-power-pcgmx22f144b-monitor"
+      },
+      {
+        "name": "Dahua DHI-LM22-A220 21.45\" 144Hz FHD VA Monitor",
+        "price_bdt": 8400,
+        "url": "https://www.startech.com.bd/dahua-dhi-lm22-a220-fhd-monitor"
       }
     ],
     "keyboard": [
@@ -932,11 +932,6 @@
         "url": "https://www.startech.com.bd/xtrike-me-gm-110-gaming-mouse"
       },
       {
-        "name": "Havit HV-MS1003 RGB Backlit Gaming Mouse",
-        "price_bdt": 470,
-        "url": "https://www.startech.com.bd/havit-hv-ms1003-rgb-gaming-mouse"
-      },
-      {
         "name": "Inphic W1s Wired Office Mouse",
         "price_bdt": 500,
         "url": "https://www.startech.com.bd/inphic-w1s-mouse"
@@ -1020,6 +1015,11 @@
         "name": "Havit Gamenote HV-MS1001S RGB Backlit Programmable Gaming Mouse",
         "price_bdt": 850,
         "url": "https://www.startech.com.bd/havit-gamenote-hv-ms1001s-rgb-gaming-mouse"
+      },
+      {
+        "name": "Fantech WG10 Raigor II Wirless Gaming Mouse",
+        "price_bdt": 790,
+        "url": "https://www.startech.com.bd/fantech-wg10-raigor-ii-mouse"
       }
     ]
   }
